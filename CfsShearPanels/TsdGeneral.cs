@@ -1,6 +1,8 @@
 using TSD.API.Remoting;
 using TSD.API.Remoting.Structure;
 using TSD.API.Remoting.Document;
+using TSD.API.Remoting.Units;
+using TSD.API.Remoting.Settings;
 
 namespace CfsShearPanels;
 
@@ -8,15 +10,9 @@ public static class TsdGeneral {
     public static IModel? Model { get; private set; }
     public static IDocument? Document { get; private set; }
     public static IApplication? Application { get; private set; }
+    public static IUnitConverter? UnitConverter { get; private set; }
+    public static IModelSettings? ModelSettings { get; private set; }
 
-    public static async Task<bool> GetFirstModelAsync(int port) {
-        if (await ApplicationFactory.ConnectToRunningApplicationAsync(port) is not IApplication app) { WriteLine("no app"); return false; }
-        if (await app.GetDocumentAsync() is not IDocument document) { WriteLine("not document"); return false; }
-        if (await document.GetModelAsync() is not IModel model) { WriteLine("not model"); return false; }
-        (Application, Document, Model) = (app, document, model);
-        return true;
-
-    }
     public static async Task<bool> GetModelAsync() {
         List<IApplication> tsdInstances = [.. await ApplicationFactory.GetRunningApplicationsAsync()];
 
@@ -40,6 +36,8 @@ public static class TsdGeneral {
 
         if (!SelectFromMultModels(models, out (IApplication, IDocument, IModel) selection)) { return false; }
         (Application, Document, Model) = selection;
+        UnitConverter = Application.UnitConverter;
+        ModelSettings = await Model.GetSettingsAsync();
 
         // WriteLine($"\n{"".PadLeft(40, '-')}\n");
         // WriteLine($"Selected:\n  Application: {Application};\n  Document: {Document.Path};\n  Model:{Model.Id}.");

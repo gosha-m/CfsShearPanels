@@ -1,0 +1,2070 @@
+<WorkspaceViewModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <CustomWorkspace />
+  <BeamViewModels />
+  <GeneralInteractionsViewModels />
+  <XBraceViewModels>
+    <BaseWorkSpaceModel xsi:type="XBraceWs">
+      <WSDisplayTitle>X-Brace 1</WSDisplayTitle>
+      <WSModelName>XBraceModel</WSModelName>
+      <IsAlphabeticalOrder>false</IsAlphabeticalOrder>
+      <IsEnteredOrder>true</IsEnteredOrder>
+      <IsCollapsedModelName>false</IsCollapsedModelName>
+      <IsIncludeForPrint>true</IsIncludeForPrint>
+      <beamViewModel>
+        <ModelName>Beam</ModelName>
+        <LengthConversion>1</LengthConversion>
+        <SpanConversion>1</SpanConversion>
+        <UniformLoadConversion>1</UniformLoadConversion>
+        <StressConversion>1</StressConversion>
+        <MomentConversion>1</MomentConversion>
+        <MomentConversion2>1</MomentConversion2>
+        <ForceConversion>1</ForceConversion>
+        <PressureConversion>1</PressureConversion>
+        <BigUniformLoadConversion>1</BigUniformLoadConversion>
+        <UnifTorsionConversion>1</UnifTorsionConversion>
+        <TorqueConversion>1</TorqueConversion>
+        <IsLoaded>false</IsLoaded>
+        <IsPunched>true</IsPunched>
+        <IsSpanChangeComplete>true</IsSpanChangeComplete>
+        <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+        <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+        <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+        <LengthUnit>in</LengthUnit>
+        <FcUnit>ksi</FcUnit>
+        <ThicknessUnit>mils</ThicknessUnit>
+        <IsCustomizeName>false</IsCustomizeName>
+        <IsModalNameChanged>false</IsModalNameChanged>
+        <StressUnit>ksi</StressUnit>
+        <MomentUnit>ft-lb</MomentUnit>
+        <MomentUnit2>in-k</MomentUnit2>
+        <UniformLoadUnit>lb/ft</UniformLoadUnit>
+        <UniformLoadBeamUnit>psf</UniformLoadBeamUnit>
+        <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+        <ForceUnit>lb</ForceUnit>
+        <BigForceUnit>kips</BigForceUnit>
+        <PressureUnit>psf</PressureUnit>
+        <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+        <SelectedIndex>0</SelectedIndex>
+        <SpanUnit>ft</SpanUnit>
+        <KPhiUnit>lb-in/in</KPhiUnit>
+        <TriAreaUnit>ft^2</TriAreaUnit>
+        <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+        <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+        <TensionUnit>lb/Strap</TensionUnit>
+        <LengthContentUnit>Length (ft)</LengthContentUnit>
+        <HeightContentUnit>Height (ft)</HeightContentUnit>
+        <VContentUnit>V (lb)</VContentUnit>
+        <IsEnable>true</IsEnable>
+        <IsCalculationNeed>true</IsCalculationNeed>
+        <SkipCalculations>false</SkipCalculations>
+        <HasError>Collapsed</HasError>
+        <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+        <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+        <SelectedInterConnectionSpacing>12</SelectedInterConnectionSpacing>
+        <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+        <ConnectionLoadModifier>1</ConnectionLoadModifier>
+        <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+        <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+        <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+        <PointLoads />
+        <GravityPointLoads />
+        <MomentPointLoads />
+        <SlopedLoads />
+        <IsMovedDataFromWallWithOpening>false</IsMovedDataFromWallWithOpening>
+        <IsMovedDataFromWallWith2SpanOpening>false</IsMovedDataFromWallWith2SpanOpening>
+        <IsMovedDataFromSpandrel>false</IsMovedDataFromSpandrel>
+        <GrpBxAxialFlexuralStatus>false</GrpBxAxialFlexuralStatus>
+        <ChkBxAxialFlexuralChecked>true</ChkBxAxialFlexuralChecked>
+        <PropResultVisibility>Collapsed</PropResultVisibility>
+        <ResultVisibility>Visible</ResultVisibility>
+        <HSSTabVisibility>Visible</HSSTabVisibility>
+        <IsHSSSelected>false</IsHSSSelected>
+        <BeamMode>BeamJoistMode</BeamMode>
+        <IsManualBracing>false</IsManualBracing>
+        <IsFirstSettingBracing>true</IsFirstSettingBracing>
+        <IsPerSpanFlexuralInputBracing>false</IsPerSpanFlexuralInputBracing>
+        <SelectedSheathOption>HalfInchSixScrews</SelectedSheathOption>
+        <TextOrientationAngle>270</TextOrientationAngle>
+        <TextUniformLoadOrientationAngle>270</TextUniformLoadOrientationAngle>
+        <TopOverhang>false</TopOverhang>
+        <BottomOverhang>false</BottomOverhang>
+        <OverHangIB1a>0</OverHangIB1a>
+        <Span>Span1</Span>
+        <SpanIndex>1</SpanIndex>
+        <OverHangUniformLoadIB1b>0</OverHangUniformLoadIB1b>
+        <OverHangUniformLoadUnfactoredIB1b>0</OverHangUniformLoadUnfactoredIB1b>
+        <SpanIB2a>10</SpanIB2a>
+        <SpanUniformLoadIB2b>26.666666666666664</SpanUniformLoadIB2b>
+        <SpanUniformLoadUnfactoredIB2b>20</SpanUniformLoadUnfactoredIB2b>
+        <SpanIB3a>10</SpanIB3a>
+        <SpanUniformLoadIB3b>26.666666666666664</SpanUniformLoadIB3b>
+        <SpanUniformLoadUnfactoredIB3b>20</SpanUniformLoadUnfactoredIB3b>
+        <SpanIB4a>10</SpanIB4a>
+        <SpanUniformLoadIB4b>26.666666666666664</SpanUniformLoadIB4b>
+        <SpanUniformLoadUnfactoredIB4b>20</SpanUniformLoadUnfactoredIB4b>
+        <OverHangIB5a>0</OverHangIB5a>
+        <OverHangUniformLoadIB5b>0</OverHangUniformLoadIB5b>
+        <OverHangUniformLoadUnfactoredIB5b>0</OverHangUniformLoadUnfactoredIB5b>
+        <OverHangWidthIB1a>0</OverHangWidthIB1a>
+        <OverHangWidthIB5a>0</OverHangWidthIB5a>
+        <OverHangUniformLoadWidthIB1b>0</OverHangUniformLoadWidthIB1b>
+        <SpanWidthIB2a>0</SpanWidthIB2a>
+        <SpanUniformLoadWidthIB2b>20</SpanUniformLoadWidthIB2b>
+        <SpanWidthIB3a>310</SpanWidthIB3a>
+        <SpanUniformLoadWidthIB3b>0</SpanUniformLoadWidthIB3b>
+        <SpanWidthIB4a>0</SpanWidthIB4a>
+        <SpanUniformLoadWidthIB4b>0</SpanUniformLoadWidthIB4b>
+        <OverHangUniformLoadWidthIB5b>0</OverHangUniformLoadWidthIB5b>
+        <OverHangUniformLoadIB1bArrowOrientation>0</OverHangUniformLoadIB1bArrowOrientation>
+        <OverHangUniformLoadIB1bArrowFlowDirection>RightToLeft</OverHangUniformLoadIB1bArrowFlowDirection>
+        <OverHangUniformLoadIB1bArrowMargin>
+          <Left>-2</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </OverHangUniformLoadIB1bArrowMargin>
+        <SpanUniformLoadIB2bArrowOrientation>0</SpanUniformLoadIB2bArrowOrientation>
+        <SpanUniformLoadIB2bArrowFlowDirection>RightToLeft</SpanUniformLoadIB2bArrowFlowDirection>
+        <SpanUniformLoadIB2bArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </SpanUniformLoadIB2bArrowMargin>
+        <SpanUniformLoadIB3bArrowOrientation>0</SpanUniformLoadIB3bArrowOrientation>
+        <SpanUniformLoadIB3bArrowFlowDirection>RightToLeft</SpanUniformLoadIB3bArrowFlowDirection>
+        <SpanUniformLoadIB3bArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </SpanUniformLoadIB3bArrowMargin>
+        <SpanUniformLoadIB4bArrowOrientation>0</SpanUniformLoadIB4bArrowOrientation>
+        <SpanUniformLoadIB4bArrowFlowDirection>RightToLeft</SpanUniformLoadIB4bArrowFlowDirection>
+        <SpanUniformLoadIB4bArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </SpanUniformLoadIB4bArrowMargin>
+        <OverHangUniformLoadIB5bArrowOrientation>0</OverHangUniformLoadIB5bArrowOrientation>
+        <OverHangUniformLoadIB5bArrowFlowDirection>RightToLeft</OverHangUniformLoadIB5bArrowFlowDirection>
+        <OverHangUniformLoadIB5bArrowMargin>
+          <Left>-2</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </OverHangUniformLoadIB5bArrowMargin>
+        <ArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </ArrowMargin>
+        <Factor>300</Factor>
+        <MinWidth>10</MinWidth>
+        <TotalWidth>10</TotalWidth>
+        <MaxHeight>26.666666666666664</MaxHeight>
+        <TotalRectangleWidth>310</TotalRectangleWidth>
+        <TotalArrorWidth>310</TotalArrorWidth>
+        <TotalSlopLoadWidth>380</TotalSlopLoadWidth>
+        <TotalMomentLoadWidth>340</TotalMomentLoadWidth>
+        <MomentLoadMargin>
+          <Left>0</Left>
+          <Top>10</Top>
+          <Right>30</Right>
+          <Bottom>5</Bottom>
+        </MomentLoadMargin>
+        <OverHangIB1aTemp>0</OverHangIB1aTemp>
+        <SpanIB2aTemp>0</SpanIB2aTemp>
+        <SpanIB3aTemp>0</SpanIB3aTemp>
+        <SpanIB4aTemp>0</SpanIB4aTemp>
+        <OverHangIB5aTemp>0</OverHangIB5aTemp>
+        <TotalRectangleWidthTemp>0</TotalRectangleWidthTemp>
+        <TopUniformLoadH>0</TopUniformLoadH>
+        <Span1UniformLoadH>0</Span1UniformLoadH>
+        <Span2UniformLoadH>24</Span2UniformLoadH>
+        <Span3UniformLoadH>0</Span3UniformLoadH>
+        <BottomUniformLoadH>4</BottomUniformLoadH>
+        <PointLoadCount>0</PointLoadCount>
+        <PointLoadList />
+        <PointLoadImageVisiblitity>Collapsed</PointLoadImageVisiblitity>
+        <RepeatingP_Load>100</RepeatingP_Load>
+        <RepeatingP_Dist>1</RepeatingP_Dist>
+        <Interval>2</Interval>
+        <PointDistName>X-Distance</PointDistName>
+        <GravityPointLoadCount>0</GravityPointLoadCount>
+        <MomentPointLoadCount>0</MomentPointLoadCount>
+        <GravityPointLoadList />
+        <MomentPointLoadList />
+        <GravityPointLoadImageVisiblitity>Collapsed</GravityPointLoadImageVisiblitity>
+        <MomentPointLoadImageVisiblitity>Collapsed</MomentPointLoadImageVisiblitity>
+        <SlopedLoadCount>0</SlopedLoadCount>
+        <IsLoadPresent>false</IsLoadPresent>
+        <SlopedLoadList />
+        <SelectedStrengthModifier>1</SelectedStrengthModifier>
+        <SelectedDeflectionModifier>0.7</SelectedDeflectionModifier>
+        <SelectedCantilever>2 x Cantilever</SelectedCantilever>
+        <IsMoreThanOneInflectionPointExists>false</IsMoreThanOneInflectionPointExists>
+        <IsConnectionEnable>true</IsConnectionEnable>
+        <Orientation>Horizontal</Orientation>
+        <OrientationAngle>90</OrientationAngle>
+        <TBaHorizontalAlignment>Right</TBaHorizontalAlignment>
+        <FlexBracingInput>
+          <BeamMode>WallStudMode</BeamMode>
+          <SelectedLeftSpan>None</SelectedLeftSpan>
+          <SelectedRightSpan>60 in</SelectedRightSpan>
+          <SelectedRightCantilever>None</SelectedRightCantilever>
+          <SelectedLeftCantilever>None</SelectedLeftCantilever>
+          <SelectedCenterSpan>60 in</SelectedCenterSpan>
+          <SelectedCmFlexuralAxial>60 in</SelectedCmFlexuralAxial>
+          <SelectedR1ConnectorValue>Base Track</SelectedR1ConnectorValue>
+          <SelectedR2ConnectorValue>SCB/MSCB (By-Pass Slide)</SelectedR2ConnectorValue>
+          <SelectedR3ConnectorValue>SCB/MSCB (By-Pass Slide)</SelectedR3ConnectorValue>
+          <SelectedR4ConnectorValue>SCB/MSCB (By-Pass Slide)</SelectedR4ConnectorValue>
+          <SelectedBraceSettings>1-Setting</SelectedBraceSettings>
+          <SelectedUniformLoadSettings>true</SelectedUniformLoadSettings>
+          <SelectedTwoPercentRule>false</SelectedTwoPercentRule>
+        </FlexBracingInput>
+        <DistortionalBucklingInput>
+          <LeftSpanKPhiFlexure>0</LeftSpanKPhiFlexure>
+          <LeftSpanKPhiAxial>0</LeftSpanKPhiAxial>
+          <SelectedLeftSpanLm>None</SelectedLeftSpanLm>
+          <LeftCantileverKPhiFlexure>0</LeftCantileverKPhiFlexure>
+          <LeftCantileverKPhiAxial>0</LeftCantileverKPhiAxial>
+          <SelectedLeftCantileverLm>None</SelectedLeftCantileverLm>
+          <RightSpanKPhiFlexure>0</RightSpanKPhiFlexure>
+          <RightSpanKPhiAxial>0</RightSpanKPhiAxial>
+          <SelectedRightSpanLm>None</SelectedRightSpanLm>
+          <RightCantileverKPhiFlexure>0</RightCantileverKPhiFlexure>
+          <RightCantileverKPhiAxial>0</RightCantileverKPhiAxial>
+          <SelectedRightCantileverLm>None</SelectedRightCantileverLm>
+          <CenterSpanKPhiFlexure>0</CenterSpanKPhiFlexure>
+          <CenterSpanKPhiAxial>0</CenterSpanKPhiAxial>
+          <SelectedCenterSpanLm>None</SelectedCenterSpanLm>
+        </DistortionalBucklingInput>
+        <BearingLengthInput>
+          <SelectedR1>1.0 in</SelectedR1>
+          <SelectedR4>1.0 in</SelectedR4>
+          <SelectedR2>1.0 in</SelectedR2>
+          <SelectedR3>1.0 in</SelectedR3>
+          <IsR1Punched>false</IsR1Punched>
+          <IsR2Punched>false</IsR2Punched>
+          <IsR3Punched>false</IsR3Punched>
+          <IsR4Punched>false</IsR4Punched>
+        </BearingLengthInput>
+        <TorsionInput>
+          <LeftSpan>0</LeftSpan>
+          <IsChecked>false</IsChecked>
+          <LeftCantilever>0</LeftCantilever>
+          <RightSpan>0</RightSpan>
+          <RightCantilever>0</RightCantilever>
+          <CenterSpan>0</CenterSpan>
+        </TorsionInput>
+        <AxialLoadInput>
+          <SelectedInterConnectionSpacing>6 in</SelectedInterConnectionSpacing>
+          <RepeatLoad>false</RepeatLoad>
+          <KyLyEqualsKtLt>false</KyLyEqualsKtLt>
+          <LeftCantilever>0</LeftCantilever>
+          <RightCantilever>0</RightCantilever>
+          <LeftSpan>0</LeftSpan>
+          <RightSpan>0</RightSpan>
+          <CenterSpan>0</CenterSpan>
+          <IsGravityLoadApplied>false</IsGravityLoadApplied>
+          <SelectedLeftSpanKtLt>None</SelectedLeftSpanKtLt>
+          <SelectedLeftCantileverKyLy>None</SelectedLeftCantileverKyLy>
+          <SelectedLeftCantileverKtLt>None</SelectedLeftCantileverKtLt>
+          <SelectedRightSpanKtLt>None</SelectedRightSpanKtLt>
+          <SelectedRightCantileverKyLy>None</SelectedRightCantileverKyLy>
+          <SelectedRightCantileverKtLt>None</SelectedRightCantileverKtLt>
+          <SelectedCenterSpanKyLy>None</SelectedCenterSpanKyLy>
+          <SelectedCenterSpanKtLt>None</SelectedCenterSpanKtLt>
+        </AxialLoadInput>
+        <AxialImageVisibility>Collapsed</AxialImageVisibility>
+        <ChangedPropertyName>UniformLoadBeamUnit</ChangedPropertyName>
+        <Bracing>60</Bracing>
+        <UniformLoad>20</UniformLoad>
+        <UniformGravityLoad>0</UniformGravityLoad>
+        <BracingText>60 in</BracingText>
+        <Spacing>16</Spacing>
+        <SpacingText>16 in</SpacingText>
+        <StartColumn>0</StartColumn>
+        <ColumnSpan>7</ColumnSpan>
+        <IsCloning>false</IsCloning>
+        <AxialKText>y</AxialKText>
+        <AxialLText>y</AxialLText>
+        <IsAnyManualASDUniformLoadApplied>false</IsAnyManualASDUniformLoadApplied>
+        <KLTextBoxEnabled>false</KLTextBoxEnabled>
+        <KLTopCantTextBoxEnabled>false</KLTopCantTextBoxEnabled>
+        <KLTopSpanTextBoxEnabled>false</KLTopSpanTextBoxEnabled>
+        <KLBottomCantTextBoxEnabled>false</KLBottomCantTextBoxEnabled>
+        <KLBottomSpanTextBoxEnabled>false</KLBottomSpanTextBoxEnabled>
+        <KTTextBoxEnabled>false</KTTextBoxEnabled>
+        <KTTopCantTextBoxEnabled>false</KTTopCantTextBoxEnabled>
+        <KTTopSpanTextBoxEnabled>false</KTTopSpanTextBoxEnabled>
+        <KTBottomCantTextBoxEnabled>false</KTBottomCantTextBoxEnabled>
+        <KTBottomSpanTextBoxEnabled>false</KTBottomSpanTextBoxEnabled>
+        <IsPointsLoadBearingLengthShowing>Visible</IsPointsLoadBearingLengthShowing>
+        <IsGravityPointsLoadBearingLengthShowing>Visible</IsGravityPointsLoadBearingLengthShowing>
+        <IsMomentsPointsLoadBearingLengthShowing>Visible</IsMomentsPointsLoadBearingLengthShowing>
+        <BeamConnectorTypeSettingR1>pin</BeamConnectorTypeSettingR1>
+        <BeamConnectorHTypeSettingR1>pin</BeamConnectorHTypeSettingR1>
+        <BeamConnectorTypeSettingR2>roller</BeamConnectorTypeSettingR2>
+        <BeamConnectorHTypeSettingR2>roller</BeamConnectorHTypeSettingR2>
+        <BeamConnectorTypeSettingR3>roller</BeamConnectorTypeSettingR3>
+        <BeamConnectorHTypeSettingR3>roller</BeamConnectorHTypeSettingR3>
+        <BeamConnectorTypeSettingR4>roller</BeamConnectorTypeSettingR4>
+        <BeamConnectorHTypeSettingR4>roller</BeamConnectorHTypeSettingR4>
+        <BeamAnchorageTypeSettingR1 />
+        <BeamAnchorageHTypeSettingR1 />
+        <BeamAnchorageTypeSettingR2 />
+        <BeamAnchorageHTypeSettingR2 />
+        <BeamAnchorageTypeSettingR3 />
+        <BeamAnchorageHTypeSettingR3 />
+        <BeamAnchorageTypeSettingR4 />
+        <BeamAnchorageHTypeSettingR4 />
+        <IsBeamConnectorOrAnchorageChange>false</IsBeamConnectorOrAnchorageChange>
+        <IsConnectorChange>false</IsConnectorChange>
+        <IsAnyConnectionItem_Selected>false</IsAnyConnectionItem_Selected>
+        <SelectedBeamConnectors />
+        <IsNeedToPreservePreviousSelection_BeamConnector>false</IsNeedToPreservePreviousSelection_BeamConnector>
+        <IsNeedToInvokeRefreshConnectorBinding>false</IsNeedToInvokeRefreshConnectorBinding>
+        <IsNeedToInvokeBeamCalculator>true</IsNeedToInvokeBeamCalculator>
+        <IsRefreshConnectorBindingNotInvokedFromPointLoad>true</IsRefreshConnectorBindingNotInvokedFromPointLoad>
+        <IsRefreshConnectorBindingNotInvokedFromSpanChanged>true</IsRefreshConnectorBindingNotInvokedFromSpanChanged>
+        <SelectedWindModule />
+        <SelectedLoadCondition>Windward (4)</SelectedLoadCondition>
+        <TOParaPet />
+        <SelectedWindModuleSpan />
+        <SelectedWindModuleCantilever />
+        <TOParapetHeight />
+        <IsImportedFromWindModule>false</IsImportedFromWindModule>
+        <IsImportedFromWindModuleEnabled>false</IsImportedFromWindModuleEnabled>
+        <IsParapetChecked>false</IsParapetChecked>
+        <IsConnectorR1Fail>false</IsConnectorR1Fail>
+        <IsConnectorR2Fail>false</IsConnectorR2Fail>
+        <IsConnectorR3Fail>false</IsConnectorR3Fail>
+        <IsConnectorR4Fail>false</IsConnectorR4Fail>
+        <IsR1ConnectorVisible>false</IsR1ConnectorVisible>
+        <IsR2ConnectorVisible>false</IsR2ConnectorVisible>
+        <IsR3ConnectorVisible>false</IsR3ConnectorVisible>
+        <IsR4ConnectorVisible>false</IsR4ConnectorVisible>
+      </beamViewModel>
+      <CommonViewModel>
+        <ModelName>CommonControlModel</ModelName>
+        <LengthConversion>1</LengthConversion>
+        <SpanConversion>1</SpanConversion>
+        <UniformLoadConversion>1</UniformLoadConversion>
+        <StressConversion>1</StressConversion>
+        <MomentConversion>1</MomentConversion>
+        <MomentConversion2>1</MomentConversion2>
+        <ForceConversion>1</ForceConversion>
+        <PressureConversion>1</PressureConversion>
+        <BigUniformLoadConversion>1</BigUniformLoadConversion>
+        <UnifTorsionConversion>1</UnifTorsionConversion>
+        <TorqueConversion>1</TorqueConversion>
+        <IsLoaded>false</IsLoaded>
+        <IsPunched>true</IsPunched>
+        <IsSpanChangeComplete>true</IsSpanChangeComplete>
+        <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+        <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+        <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+        <LengthUnit>in</LengthUnit>
+        <FcUnit>ksi</FcUnit>
+        <ThicknessUnit>mils</ThicknessUnit>
+        <IsCustomizeName>false</IsCustomizeName>
+        <IsModalNameChanged>false</IsModalNameChanged>
+        <StressUnit>ksi</StressUnit>
+        <MomentUnit>ft-lb</MomentUnit>
+        <MomentUnit2>in-k</MomentUnit2>
+        <UniformLoadUnit>lb/ft</UniformLoadUnit>
+        <UniformLoadBeamUnit>lb/ft</UniformLoadBeamUnit>
+        <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+        <ForceUnit>lb</ForceUnit>
+        <BigForceUnit>kips</BigForceUnit>
+        <PressureUnit>psf</PressureUnit>
+        <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+        <SelectedIndex>0</SelectedIndex>
+        <SpanUnit>ft</SpanUnit>
+        <KPhiUnit>lb-in/in</KPhiUnit>
+        <TriAreaUnit>ft^2</TriAreaUnit>
+        <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+        <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+        <TensionUnit>lb/Strap</TensionUnit>
+        <LengthContentUnit>Length (ft)</LengthContentUnit>
+        <HeightContentUnit>Height (ft)</HeightContentUnit>
+        <VContentUnit>V (lb)</VContentUnit>
+        <IsEnable>true</IsEnable>
+        <IsCalculationNeed>true</IsCalculationNeed>
+        <SkipCalculations>false</SkipCalculations>
+        <HasError>Visible</HasError>
+        <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+        <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+        <SelectedInterConnectionSpacing>12 in</SelectedInterConnectionSpacing>
+        <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+        <ConnectionLoadModifier>1</ConnectionLoadModifier>
+        <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+        <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+        <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+        <SelectedProtool>X-Brace Design</SelectedProtool>
+        <ShowSimpsonLogo>true</ShowSimpsonLogo>
+        <SelectedSection0>600</SelectedSection0>
+        <IsOpenFromFile>false</IsOpenFromFile>
+        <IsOpenFromJobFile_Connector>false</IsOpenFromJobFile_Connector>
+        <IsOpenFromJobFile_FloorJoistConnector>false</IsOpenFromJobFile_FloorJoistConnector>
+        <SelectedType>AISI S201 Standard</SelectedType>
+        <SelectedSection1>S200</SelectedSection1>
+        <ICSListVisibility>Collapsed</ICSListVisibility>
+        <SheathParamVisibility>Collapsed</SheathParamVisibility>
+        <SectionNameVisibility>Collapsed</SectionNameVisibility>
+        <HssListVisibility>Collapsed</HssListVisibility>
+        <DisplayScreenPropertiesVisibility>Visible</DisplayScreenPropertiesVisibility>
+        <SelectedhsssectionListValue>HSS6X6X1/4</SelectedhsssectionListValue>
+        <IsSectionTypeEnable>true</IsSectionTypeEnable>
+        <SectionVisibility>Visible</SectionVisibility>
+        <SectionCustomVisibility>Visible</SectionCustomVisibility>
+        <CustomVisibility>Visible</CustomVisibility>
+        <CustomWindoeButtonVisibility>Collapsed</CustomWindoeButtonVisibility>
+        <SelectedSection2>-54</SelectedSection2>
+        <SelectedMainFy>33</SelectedMainFy>
+        <CodeYearLabel>Code Year</CodeYearLabel>
+        <SectionName>X-Brace</SectionName>
+        <CodeYear>2016</CodeYear>
+        <StrCodeYear>2016</StrCodeYear>
+        <IncludedConnectorOutput>true</IncludedConnectorOutput>
+        <IncludedRosConnectorOutput>false</IncludedRosConnectorOutput>
+        <IgnoreColdWork>false</IgnoreColdWork>
+        <Punched>IsPunched</Punched>
+        <SelectedhssSection0Values>HSS</SelectedhssSection0Values>
+        <SelectedhssSection1Values>Strong</SelectedhssSection1Values>
+        <SectionTypeSetting>AISI</SectionTypeSetting>
+        <IsBuiltUpShowButtonVisible>false</IsBuiltUpShowButtonVisible>
+        <SectionDesignation>C Stud</SectionDesignation>
+        <IsMemberSelectorEnabled>false</IsMemberSelectorEnabled>
+      </CommonViewModel>
+      <XBraceViewModel>
+        <ModelName>XBraceModel</ModelName>
+        <LengthConversion>1</LengthConversion>
+        <SpanConversion>1</SpanConversion>
+        <UniformLoadConversion>1</UniformLoadConversion>
+        <StressConversion>1</StressConversion>
+        <MomentConversion>1</MomentConversion>
+        <MomentConversion2>1</MomentConversion2>
+        <ForceConversion>1</ForceConversion>
+        <PressureConversion>1</PressureConversion>
+        <BigUniformLoadConversion>1</BigUniformLoadConversion>
+        <UnifTorsionConversion>1</UnifTorsionConversion>
+        <TorqueConversion>1</TorqueConversion>
+        <IsLoaded>true</IsLoaded>
+        <IsPunched>true</IsPunched>
+        <IsSpanChangeComplete>true</IsSpanChangeComplete>
+        <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+        <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+        <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+        <LengthUnit>in</LengthUnit>
+        <FcUnit>ksi</FcUnit>
+        <ThicknessUnit>mils</ThicknessUnit>
+        <Name>Model</Name>
+        <MaskedModelName>X-Brace 1</MaskedModelName>
+        <IsCustomizeName>false</IsCustomizeName>
+        <IsModalNameChanged>false</IsModalNameChanged>
+        <StressUnit>ksi</StressUnit>
+        <MomentUnit>ft-lb</MomentUnit>
+        <MomentUnit2>in-k</MomentUnit2>
+        <UniformLoadUnit>lb/ft</UniformLoadUnit>
+        <UniformLoadBeamUnit>lb/ft</UniformLoadBeamUnit>
+        <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+        <ForceUnit>lb</ForceUnit>
+        <BigForceUnit>kips</BigForceUnit>
+        <PressureUnit>psf</PressureUnit>
+        <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+        <SelectedIndex>2</SelectedIndex>
+        <SpanUnit>ft</SpanUnit>
+        <KPhiUnit>lb-in/in</KPhiUnit>
+        <TriAreaUnit>ft^2</TriAreaUnit>
+        <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+        <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+        <TensionUnit>lb/Strap</TensionUnit>
+        <LengthContentUnit>Length (ft)</LengthContentUnit>
+        <HeightContentUnit>Height (ft)</HeightContentUnit>
+        <VContentUnit>V (lb)</VContentUnit>
+        <IsEnable>false</IsEnable>
+        <IsCalculationNeed>true</IsCalculationNeed>
+        <SkipCalculations>false</SkipCalculations>
+        <HasError>Collapsed</HasError>
+        <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+        <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+        <SelectedInterConnectionSpacing>12</SelectedInterConnectionSpacing>
+        <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+        <ConnectionLoadModifier>1</ConnectionLoadModifier>
+        <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+        <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+        <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+        <InputMode>LoadData</InputMode>
+        <LoadInput>
+          <SelectedStrengthCheckMultiplier>1</SelectedStrengthCheckMultiplier>
+          <SelectedSeismicIncreaseFactor>1.0</SelectedSeismicIncreaseFactor>
+          <VWind>1500</VWind>
+          <VSeismic>0</VSeismic>
+          <SelectedCodeReference>IBC 2012</SelectedCodeReference>
+        </LoadInput>
+        <StrapInput>
+          <SelectedSide>1</SelectedSide>
+          <SelectedFy>33 ksi</SelectedFy>
+          <SelectedWidth>6 in</SelectedWidth>
+          <SelectedDesignThickness>0.0451 in</SelectedDesignThickness>
+          <SelectedFu>65 ksi</SelectedFu>
+          <SelectedNetWidth>5.5 in</SelectedNetWidth>
+        </StrapInput>
+        <ChordInput>
+          <AdditionalAxialLoads>0</AdditionalAxialLoads>
+          <AdditionalMoment>0</AdditionalMoment>
+          <ShowChordStrength>false</ShowChordStrength>
+          <SelectedAxialBracing>None</SelectedAxialBracing>
+          <SelectedFlexuralBracing>Full</SelectedFlexuralBracing>
+          <KPhi>0</KPhi>
+          <SelectedLm>None</SelectedLm>
+        </ChordInput>
+        <StrapConnectionInput>
+          <TopStrapConnection>
+            <SelectedConnectionCapacity>263</SelectedConnectionCapacity>
+            <SelectedConnectionCapacityUnits>lb/Fasteners</SelectedConnectionCapacityUnits>
+            <PureTension>false</PureTension>
+            <VericalandHorizontal>true</VericalandHorizontal>
+          </TopStrapConnection>
+          <BottomStrapConnection>
+            <SelectedConnectionCapacity>263</SelectedConnectionCapacity>
+            <SelectedConnectionCapacityUnits>lb/Fasteners</SelectedConnectionCapacityUnits>
+            <PureTension>false</PureTension>
+            <VericalandHorizontal>true</VericalandHorizontal>
+          </BottomStrapConnection>
+          <TopConnection>
+            <AT>0</AT>
+            <PTorVHTop>Vert. and Horiz</PTorVHTop>
+            <ConnTypeTop>Generic Fasteners</ConnTypeTop>
+            <VaTopText>#10 43-mil (33 ksi) Pa = 263</VaTopText>
+            <VaTop>263</VaTop>
+          </TopConnection>
+          <BottomConnection>
+            <AT>0</AT>
+            <PTorVHBott>Vert. and Horiz</PTorVHBott>
+            <ConnTypeBott>Generic Fasteners</ConnTypeBott>
+            <VaBott>263</VaBott>
+            <VaBottText>#10 43-mil (33 ksi) Pa = 263</VaBottText>
+          </BottomConnection>
+        </StrapConnectionInput>
+        <SPLGBeamer>
+          <LengthConversion>1</LengthConversion>
+          <SpanConversion>0</SpanConversion>
+          <UniformLoadConversion>0</UniformLoadConversion>
+          <StressConversion>0</StressConversion>
+          <MomentConversion>0</MomentConversion>
+          <MomentConversion2>0</MomentConversion2>
+          <ForceConversion>0</ForceConversion>
+          <PressureConversion>0</PressureConversion>
+          <BigUniformLoadConversion>0</BigUniformLoadConversion>
+          <UnifTorsionConversion>0</UnifTorsionConversion>
+          <TorqueConversion>0</TorqueConversion>
+          <IsLoaded>false</IsLoaded>
+          <IsPunched>true</IsPunched>
+          <IsSpanChangeComplete>true</IsSpanChangeComplete>
+          <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+          <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+          <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+          <LengthUnit>in</LengthUnit>
+          <FcUnit>ksi</FcUnit>
+          <ThicknessUnit>mils</ThicknessUnit>
+          <IsCustomizeName>false</IsCustomizeName>
+          <IsModalNameChanged>false</IsModalNameChanged>
+          <StressUnit>ksi</StressUnit>
+          <MomentUnit>ft-lb</MomentUnit>
+          <MomentUnit2>in-k</MomentUnit2>
+          <UniformLoadUnit>lb/ft</UniformLoadUnit>
+          <UniformLoadBeamUnit>lb/ft</UniformLoadBeamUnit>
+          <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+          <ForceUnit>lb</ForceUnit>
+          <BigForceUnit>kips</BigForceUnit>
+          <PressureUnit>psf</PressureUnit>
+          <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+          <SelectedIndex>0</SelectedIndex>
+          <SpanUnit>ft</SpanUnit>
+          <KPhiUnit>lb-in/in</KPhiUnit>
+          <TriAreaUnit>ft^2</TriAreaUnit>
+          <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+          <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+          <TensionUnit>lb/Strap</TensionUnit>
+          <LengthContentUnit>Length (ft)</LengthContentUnit>
+          <HeightContentUnit>Height (ft)</HeightContentUnit>
+          <VContentUnit>V (lb)</VContentUnit>
+          <IsEnable>true</IsEnable>
+          <IsCalculationNeed>true</IsCalculationNeed>
+          <SkipCalculations>false</SkipCalculations>
+          <HasError>Collapsed</HasError>
+          <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+          <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+          <SelectedInterConnectionSpacing>12</SelectedInterConnectionSpacing>
+          <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+          <ConnectionLoadModifier>1</ConnectionLoadModifier>
+          <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+          <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+          <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+          <ReturnToButtonControlClick>UL</ReturnToButtonControlClick>
+          <Strength>Strength100</Strength>
+          <Deflection>Deflection100</Deflection>
+        </SPLGBeamer>
+        <FyContentUnit>Fy (ksi)</FyContentUnit>
+        <WidthContentUnit>Width (in)</WidthContentUnit>
+        <DesignThicknessContentUnit>Design Thickness (in)</DesignThicknessContentUnit>
+        <FuContentUnit>Fu (ksi)</FuContentUnit>
+        <HDNameList>
+          <ListItem>
+            <Name>S/HDU4 - 33</Name>
+            <Value>1</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - 43</Name>
+            <Value>2</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - 54</Name>
+            <Value>3</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 33</Name>
+            <Value>4</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 43</Name>
+            <Value>5</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 54</Name>
+            <Value>6</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 68</Name>
+            <Value>7</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 33</Name>
+            <Value>8</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 43</Name>
+            <Value>9</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 54</Name>
+            <Value>10</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 68</Name>
+            <Value>11</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 97</Name>
+            <Value>12</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 43</Name>
+            <Value>13</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 54</Name>
+            <Value>14</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 68</Name>
+            <Value>15</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 97</Name>
+            <Value>16</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - (2) 33</Name>
+            <Value>17</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - (2) 43</Name>
+            <Value>18</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - (2) 54</Name>
+            <Value>19</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - (2) 33</Name>
+            <Value>20</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - (2) 43</Name>
+            <Value>21</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - (2) 54</Name>
+            <Value>22</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - (2) 33</Name>
+            <Value>23</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - (2) 43</Name>
+            <Value>24</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - (2) 54</Name>
+            <Value>25</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - (2) 33</Name>
+            <Value>26</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - (2) 43</Name>
+            <Value>27</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - (2) 54</Name>
+            <Value>28</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 Hvy Hex - (2) 43</Name>
+            <Value>29</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 Hvy Hex - (2) 54</Name>
+            <Value>30</Value>
+          </ListItem>
+          <ListItem>
+            <Name>DTT1Z-33</Name>
+            <Value>31</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/LTT20 - 33</Name>
+            <Value>32</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/DTT2Z - (2) 33</Name>
+            <Value>33</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/DTT2Z -33</Name>
+            <Value>34</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/DTT2Z -43</Name>
+            <Value>35</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT4 - (2) 33</Name>
+            <Value>36</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT4-33</Name>
+            <Value>37</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT5 - (2) 43</Name>
+            <Value>38</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT5 - 43</Name>
+            <Value>39</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT5 - 54</Name>
+            <Value>40</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8B - (2) 33</Name>
+            <Value>41</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8B - (2) 43</Name>
+            <Value>42</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8B - (2) 54</Name>
+            <Value>43</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8S - (2) 33</Name>
+            <Value>44</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8S - (2) 43</Name>
+            <Value>45</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8S - (2) 54</Name>
+            <Value>46</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10B - (2) 33</Name>
+            <Value>47</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10B - (2) 43</Name>
+            <Value>48</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10B - (2) 54</Name>
+            <Value>49</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10S - (2) 33</Name>
+            <Value>50</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10S - (2) 43</Name>
+            <Value>51</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10S - (2) 54</Name>
+            <Value>52</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15B - (2) 43</Name>
+            <Value>53</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15B - (2) 54</Name>
+            <Value>54</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15S - (2) 43</Name>
+            <Value>55</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15S - (2) 54</Name>
+            <Value>56</Value>
+          </ListItem>
+          <ListItem>
+            <Name>None</Name>
+            <Value>0</Value>
+          </ListItem>
+        </HDNameList>
+        <SimpleShearwallDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="HTT">
+            <HoldDownandTie SortOrder="36" Chordmils="HTT4 - (2) 33" PhiTn="6675" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4395" Heighth0="12.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="37" Chordmils="HTT4-33" PhiTn="4770" DeflatPhiTn="0.187" DeflatAsd="0" Ta="3180" Heighth0="12.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="38" Chordmils="HTT5 - (2) 43" PhiTn="6970" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4670" Heighth0="16" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="39" Chordmils="HTT5 - 43" PhiTn="6505" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4240" Heighth0="16" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="40" Chordmils="HTT5 - 54" PhiTn="6425" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4150" Heighth0="16" RodDiameter="0.625" />
+          </StackedXBracesDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="SDTT">
+            <HoldDownandTie SortOrder="33" Chordmils="S/DTT2Z - (2) 33" PhiTn="2430" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1735" Heighth0="6.93" RodDiameter="0.5" />
+            <HoldDownandTie SortOrder="34" Chordmils="S/DTT2Z -33" PhiTn="2200" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1570" Heighth0="6.93" RodDiameter="0.5" />
+            <HoldDownandTie SortOrder="35" Chordmils="S/DTT2Z -43" PhiTn="2355" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1685" Heighth0="6.93" RodDiameter="0.5" />
+          </StackedXBracesDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="SHD">
+            <HoldDownandTie SortOrder="47" Chordmils="S/HD10B - (2) 33" PhiTn="8430" DeflatPhiTn="0.124" DeflatAsd="0" Ta="5840" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="48" Chordmils="S/HD10B - (2) 43" PhiTn="11565" DeflatPhiTn="0.120" DeflatAsd="0" Ta="8015" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="49" Chordmils="S/HD10B - (2) 54" PhiTn="19720" DeflatPhiTn="0.230" DeflatAsd="0" Ta="12090" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="50" Chordmils="S/HD10S - (2) 33" PhiTn="11815" DeflatPhiTn="0.192" DeflatAsd="0" Ta="7400" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="51" Chordmils="S/HD10S - (2) 43" PhiTn="17755" DeflatPhiTn="0.124" DeflatAsd="0" Ta="11120" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="52" Chordmils="S/HD10S - (2) 54" PhiTn="19520" DeflatPhiTn="0.145" DeflatAsd="0" Ta="12220" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="53" Chordmils="S/HD15B - (2) 43" PhiTn="15425" DeflatPhiTn="0.179" DeflatAsd="0" Ta="16020" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="54" Chordmils="S/HD15B - (2) 54" PhiTn="25565" DeflatPhiTn="0.121" DeflatAsd="0" Ta="16020" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="55" Chordmils="S/HD15S - (2) 43" PhiTn="19340" DeflatPhiTn="0.164" DeflatAsd="0" Ta="12110" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="56" Chordmils="S/HD15S - (2) 54" PhiTn="21565" DeflatPhiTn="0.130" DeflatAsd="0" Ta="13500" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="41" Chordmils="S/HD8B - (2) 33" PhiTn="5620" DeflatPhiTn="0.144" DeflatAsd="0" Ta="3895" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="42" Chordmils="S/HD8B - (2) 43" PhiTn="7710" DeflatPhiTn="0.146" DeflatAsd="0" Ta="5345" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="43" Chordmils="S/HD8B - (2) 54" PhiTn="14280" DeflatPhiTn="0.141" DeflatAsd="0" Ta="8950" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="44" Chordmils="S/HD8S - (2) 33" PhiTn="11715" DeflatPhiTn="0.204" DeflatAsd="0" Ta="7335" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="45" Chordmils="S/HD8S - (2) 43" PhiTn="13975" DeflatPhiTn="0.146" DeflatAsd="0" Ta="8750" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="46" Chordmils="S/HD8S - (2) 54" PhiTn="14145" DeflatPhiTn="0.162" DeflatAsd="0" Ta="8855" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="1" Chordmils="S/HDU4 - 33" PhiTn="1795" DeflatPhiTn="0.116" DeflatAsd="0.069" Ta="1195" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="2" Chordmils="S/HDU4 - 43" PhiTn="2670" DeflatPhiTn="0.106" DeflatAsd="0.068" Ta="1780" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="3" Chordmils="S/HDU4 - 54" PhiTn="4080" DeflatPhiTn="0.053" DeflatAsd="0.031" Ta="2550" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="4" Chordmils="S/HDU6 - 33" PhiTn="3590" DeflatPhiTn="0.119" DeflatAsd="0.064" Ta="2390" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="5" Chordmils="S/HDU6 - 43" PhiTn="5270" DeflatPhiTn="0.108" DeflatAsd="0.054" Ta="3295" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="6" Chordmils="S/HDU6 - 54" PhiTn="8160" DeflatPhiTn="0.167" DeflatAsd="0.073" Ta="5100" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="7" Chordmils="S/HDU6 - 68" PhiTn="8915" DeflatPhiTn="0.095" DeflatAsd="0.052" Ta="5570" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="8" Chordmils="S/HDU9 - 33" PhiTn="4570" DeflatPhiTn="0.045" DeflatAsd="0.029" Ta="2855" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="9" Chordmils="S/HDU9 - 43" PhiTn="5960" DeflatPhiTn="0.061" DeflatAsd="0.037" Ta="3725" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="10" Chordmils="S/HDU9 - 54" PhiTn="10805" DeflatPhiTn="0.131" DeflatAsd="0.071" Ta="6750" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="11" Chordmils="S/HDU9 - 68" PhiTn="13370" DeflatPhiTn="0.159" DeflatAsd="0.087" Ta="8355" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="12" Chordmils="S/HDU9 - 97" PhiTn="13370" DeflatPhiTn="0.159" DeflatAsd="0.087" Ta="8355" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="13" Chordmils="S/HDU11 - 43" PhiTn="6765" DeflatPhiTn="0.062" DeflatAsd="0.039" Ta="4225" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="14" Chordmils="S/HDU11 - 54" PhiTn="12265" DeflatPhiTn="0.109" DeflatAsd="0.07" Ta="7665" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="15" Chordmils="S/HDU11 - 68" PhiTn="15450" DeflatPhiTn="0.143" DeflatAsd="0.087" Ta="9655" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="16" Chordmils="S/HDU11 - 97" PhiTn="23880" DeflatPhiTn="0.235" DeflatAsd="0.129" Ta="14925" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="17" Chordmils="S/HDU4 - (2) 33" PhiTn="3705" DeflatPhiTn="0.149" DeflatAsd="0" Ta="2320" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="18" Chordmils="S/HDU4 - (2) 43" PhiTn="6105" DeflatPhiTn="0.190" DeflatAsd="0" Ta="3825" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="19" Chordmils="S/HDU4 - (2) 54" PhiTn="6345" DeflatPhiTn="0.156" DeflatAsd="0" Ta="3970" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="20" Chordmils="S/HDU6 - (2) 33" PhiTn="8495" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4895" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="21" Chordmils="S/HDU6 - (2) 43" PhiTn="9690" DeflatPhiTn="0.250" DeflatAsd="0" Ta="6125" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="22" Chordmils="S/HDU6 - (2) 54" PhiTn="9785" DeflatPhiTn="0.234" DeflatAsd="0" Ta="6125" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="23" Chordmils="S/HDU9 - (2) 33" PhiTn="11125" DeflatPhiTn="0.189" DeflatAsd="0" Ta="6965" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="24" Chordmils="S/HDU9 - (2) 43" PhiTn="15485" DeflatPhiTn="0.250" DeflatAsd="0" Ta="9255" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="25" Chordmils="S/HDU9 - (2) 54" PhiTn="15960" DeflatPhiTn="0.225" DeflatAsd="0" Ta="9990" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="26" Chordmils="S/HDU11 - (2) 33" PhiTn="11125" DeflatPhiTn="0.189" DeflatAsd="0" Ta="6965" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="27" Chordmils="S/HDU11 - (2) 43" PhiTn="15330" DeflatPhiTn="0.162" DeflatAsd="0" Ta="9595" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="28" Chordmils="S/HDU11 - (2) 54" PhiTn="15460" DeflatPhiTn="0.158" DeflatAsd="0" Ta="9675" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="29" Chordmils="S/HDU11 Hvy Hex - (2) 43" PhiTn="17500" DeflatPhiTn="0.250" DeflatAsd="0" Ta="11100" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="30" Chordmils="S/HDU11 Hvy Hex - (2) 54" PhiTn="19445" DeflatPhiTn="0.243" DeflatAsd="0" Ta="12175" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="31" Chordmils="DTT1Z-33" PhiTn="1270" DeflatPhiTn="0.25" DeflatAsd="0" Ta="905" Heighth0="7.125" RodDiameter="0.375" />
+          </StackedXBracesDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="SLTT">
+            <HoldDownandTie SortOrder="32" Chordmils="S/LTT20 - 33" PhiTn="1890" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1200" Heighth0="20" RodDiameter="0.5" />
+          </StackedXBracesDataHoldDownandTieData>
+        </SimpleShearwallDataHoldDownandTieData>
+        <LrodItemSource>
+          <ListItem>
+            <Unit />
+            <Name>4 in</Name>
+            <Value>4</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>8 in</Name>
+            <Value>8</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>10 in</Name>
+            <Value>10</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>12 in</Name>
+            <Value>12</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>16 in</Name>
+            <Value>16</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>18 in</Name>
+            <Value>18</Value>
+          </ListItem>
+        </LrodItemSource>
+        <SelectedHDName>S/HDU4 - 43</SelectedHDName>
+        <PhiTn>2670</PhiTn>
+        <DeflatPhiTn>0.106</DeflatPhiTn>
+        <Ta>1780</Ta>
+        <Height0>7.875</Height0>
+        <RodDiameter>0.625</RodDiameter>
+        <Dv>0.106</Dv>
+        <DvAsd>0.068</DvAsd>
+        <RodArea>0.30679615757712825</RodArea>
+        <SelectedLrodText>4 in</SelectedLrodText>
+        <SelectedLrod>4</SelectedLrod>
+        <Length>10</Length>
+        <Height>10</Height>
+      </XBraceViewModel>
+    </BaseWorkSpaceModel>
+    <BaseWorkSpaceModel xsi:type="XBraceWs">
+      <WSDisplayTitle>X-Brace 2</WSDisplayTitle>
+      <WSModelName>XBraceModel</WSModelName>
+      <IsAlphabeticalOrder>false</IsAlphabeticalOrder>
+      <IsEnteredOrder>true</IsEnteredOrder>
+      <IsCollapsedModelName>false</IsCollapsedModelName>
+      <IsIncludeForPrint>true</IsIncludeForPrint>
+      <beamViewModel>
+        <ModelName>Beam</ModelName>
+        <LengthConversion>1</LengthConversion>
+        <SpanConversion>1</SpanConversion>
+        <UniformLoadConversion>1</UniformLoadConversion>
+        <StressConversion>1</StressConversion>
+        <MomentConversion>1</MomentConversion>
+        <MomentConversion2>1</MomentConversion2>
+        <ForceConversion>1</ForceConversion>
+        <PressureConversion>1</PressureConversion>
+        <BigUniformLoadConversion>1</BigUniformLoadConversion>
+        <UnifTorsionConversion>1</UnifTorsionConversion>
+        <TorqueConversion>1</TorqueConversion>
+        <IsLoaded>true</IsLoaded>
+        <IsPunched>true</IsPunched>
+        <IsSpanChangeComplete>true</IsSpanChangeComplete>
+        <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+        <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+        <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+        <LengthUnit>in</LengthUnit>
+        <FcUnit>ksi</FcUnit>
+        <ThicknessUnit>mils</ThicknessUnit>
+        <IsCustomizeName>false</IsCustomizeName>
+        <IsModalNameChanged>false</IsModalNameChanged>
+        <StressUnit>ksi</StressUnit>
+        <MomentUnit>ft-lb</MomentUnit>
+        <MomentUnit2>in-k</MomentUnit2>
+        <UniformLoadUnit>lb/ft</UniformLoadUnit>
+        <UniformLoadBeamUnit>psf</UniformLoadBeamUnit>
+        <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+        <ForceUnit>lb</ForceUnit>
+        <BigForceUnit>kips</BigForceUnit>
+        <PressureUnit>psf</PressureUnit>
+        <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+        <SelectedIndex>0</SelectedIndex>
+        <SpanUnit>ft</SpanUnit>
+        <KPhiUnit>lb-in/in</KPhiUnit>
+        <TriAreaUnit>ft^2</TriAreaUnit>
+        <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+        <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+        <TensionUnit>lb/Strap</TensionUnit>
+        <LengthContentUnit>Length (ft)</LengthContentUnit>
+        <HeightContentUnit>Height (ft)</HeightContentUnit>
+        <VContentUnit>V (lb)</VContentUnit>
+        <IsEnable>true</IsEnable>
+        <IsCalculationNeed>true</IsCalculationNeed>
+        <SkipCalculations>false</SkipCalculations>
+        <HasError>Collapsed</HasError>
+        <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+        <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+        <SelectedInterConnectionSpacing>12</SelectedInterConnectionSpacing>
+        <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+        <ConnectionLoadModifier>1</ConnectionLoadModifier>
+        <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+        <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+        <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+        <PointLoads />
+        <GravityPointLoads />
+        <MomentPointLoads />
+        <SlopedLoads />
+        <IsMovedDataFromWallWithOpening>false</IsMovedDataFromWallWithOpening>
+        <IsMovedDataFromWallWith2SpanOpening>false</IsMovedDataFromWallWith2SpanOpening>
+        <IsMovedDataFromSpandrel>false</IsMovedDataFromSpandrel>
+        <GrpBxAxialFlexuralStatus>false</GrpBxAxialFlexuralStatus>
+        <ChkBxAxialFlexuralChecked>true</ChkBxAxialFlexuralChecked>
+        <PropResultVisibility>Collapsed</PropResultVisibility>
+        <ResultVisibility>Visible</ResultVisibility>
+        <HSSTabVisibility>Visible</HSSTabVisibility>
+        <IsHSSSelected>false</IsHSSSelected>
+        <BeamMode>BeamJoistMode</BeamMode>
+        <IsManualBracing>false</IsManualBracing>
+        <IsFirstSettingBracing>true</IsFirstSettingBracing>
+        <IsPerSpanFlexuralInputBracing>false</IsPerSpanFlexuralInputBracing>
+        <SelectedSheathOption>HalfInchSixScrews</SelectedSheathOption>
+        <TextOrientationAngle>270</TextOrientationAngle>
+        <TextUniformLoadOrientationAngle>270</TextUniformLoadOrientationAngle>
+        <TopOverhang>false</TopOverhang>
+        <BottomOverhang>false</BottomOverhang>
+        <OverHangIB1a>0</OverHangIB1a>
+        <Span>Span1</Span>
+        <SpanIndex>1</SpanIndex>
+        <OverHangUniformLoadIB1b>0</OverHangUniformLoadIB1b>
+        <OverHangUniformLoadUnfactoredIB1b>0</OverHangUniformLoadUnfactoredIB1b>
+        <SpanIB2a>10</SpanIB2a>
+        <SpanUniformLoadIB2b>26.666666666666664</SpanUniformLoadIB2b>
+        <SpanUniformLoadUnfactoredIB2b>20</SpanUniformLoadUnfactoredIB2b>
+        <SpanIB3a>10</SpanIB3a>
+        <SpanUniformLoadIB3b>26.666666666666664</SpanUniformLoadIB3b>
+        <SpanUniformLoadUnfactoredIB3b>20</SpanUniformLoadUnfactoredIB3b>
+        <SpanIB4a>10</SpanIB4a>
+        <SpanUniformLoadIB4b>26.666666666666664</SpanUniformLoadIB4b>
+        <SpanUniformLoadUnfactoredIB4b>20</SpanUniformLoadUnfactoredIB4b>
+        <OverHangIB5a>0</OverHangIB5a>
+        <OverHangUniformLoadIB5b>0</OverHangUniformLoadIB5b>
+        <OverHangUniformLoadUnfactoredIB5b>0</OverHangUniformLoadUnfactoredIB5b>
+        <OverHangWidthIB1a>0</OverHangWidthIB1a>
+        <OverHangWidthIB5a>0</OverHangWidthIB5a>
+        <OverHangUniformLoadWidthIB1b>0</OverHangUniformLoadWidthIB1b>
+        <SpanWidthIB2a>0</SpanWidthIB2a>
+        <SpanUniformLoadWidthIB2b>20</SpanUniformLoadWidthIB2b>
+        <SpanWidthIB3a>310</SpanWidthIB3a>
+        <SpanUniformLoadWidthIB3b>0</SpanUniformLoadWidthIB3b>
+        <SpanWidthIB4a>0</SpanWidthIB4a>
+        <SpanUniformLoadWidthIB4b>0</SpanUniformLoadWidthIB4b>
+        <OverHangUniformLoadWidthIB5b>0</OverHangUniformLoadWidthIB5b>
+        <OverHangUniformLoadIB1bArrowOrientation>0</OverHangUniformLoadIB1bArrowOrientation>
+        <OverHangUniformLoadIB1bArrowFlowDirection>RightToLeft</OverHangUniformLoadIB1bArrowFlowDirection>
+        <OverHangUniformLoadIB1bArrowMargin>
+          <Left>-2</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </OverHangUniformLoadIB1bArrowMargin>
+        <SpanUniformLoadIB2bArrowOrientation>0</SpanUniformLoadIB2bArrowOrientation>
+        <SpanUniformLoadIB2bArrowFlowDirection>RightToLeft</SpanUniformLoadIB2bArrowFlowDirection>
+        <SpanUniformLoadIB2bArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </SpanUniformLoadIB2bArrowMargin>
+        <SpanUniformLoadIB3bArrowOrientation>0</SpanUniformLoadIB3bArrowOrientation>
+        <SpanUniformLoadIB3bArrowFlowDirection>RightToLeft</SpanUniformLoadIB3bArrowFlowDirection>
+        <SpanUniformLoadIB3bArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </SpanUniformLoadIB3bArrowMargin>
+        <SpanUniformLoadIB4bArrowOrientation>0</SpanUniformLoadIB4bArrowOrientation>
+        <SpanUniformLoadIB4bArrowFlowDirection>RightToLeft</SpanUniformLoadIB4bArrowFlowDirection>
+        <SpanUniformLoadIB4bArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </SpanUniformLoadIB4bArrowMargin>
+        <OverHangUniformLoadIB5bArrowOrientation>0</OverHangUniformLoadIB5bArrowOrientation>
+        <OverHangUniformLoadIB5bArrowFlowDirection>RightToLeft</OverHangUniformLoadIB5bArrowFlowDirection>
+        <OverHangUniformLoadIB5bArrowMargin>
+          <Left>-2</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </OverHangUniformLoadIB5bArrowMargin>
+        <ArrowMargin>
+          <Left>-3</Left>
+          <Top>0</Top>
+          <Right>0</Right>
+          <Bottom>0</Bottom>
+        </ArrowMargin>
+        <Factor>300</Factor>
+        <MinWidth>10</MinWidth>
+        <TotalWidth>10</TotalWidth>
+        <MaxHeight>26.666666666666664</MaxHeight>
+        <TotalRectangleWidth>310</TotalRectangleWidth>
+        <TotalArrorWidth>310</TotalArrorWidth>
+        <TotalSlopLoadWidth>380</TotalSlopLoadWidth>
+        <TotalMomentLoadWidth>340</TotalMomentLoadWidth>
+        <MomentLoadMargin>
+          <Left>0</Left>
+          <Top>10</Top>
+          <Right>30</Right>
+          <Bottom>5</Bottom>
+        </MomentLoadMargin>
+        <OverHangIB1aTemp>0</OverHangIB1aTemp>
+        <SpanIB2aTemp>0</SpanIB2aTemp>
+        <SpanIB3aTemp>0</SpanIB3aTemp>
+        <SpanIB4aTemp>0</SpanIB4aTemp>
+        <OverHangIB5aTemp>0</OverHangIB5aTemp>
+        <TotalRectangleWidthTemp>0</TotalRectangleWidthTemp>
+        <TopUniformLoadH>0</TopUniformLoadH>
+        <Span1UniformLoadH>0</Span1UniformLoadH>
+        <Span2UniformLoadH>24</Span2UniformLoadH>
+        <Span3UniformLoadH>0</Span3UniformLoadH>
+        <BottomUniformLoadH>4</BottomUniformLoadH>
+        <PointLoadCount>0</PointLoadCount>
+        <PointLoadList />
+        <PointLoadImageVisiblitity>Collapsed</PointLoadImageVisiblitity>
+        <RepeatingP_Load>100</RepeatingP_Load>
+        <RepeatingP_Dist>1</RepeatingP_Dist>
+        <Interval>2</Interval>
+        <PointDistName>X-Distance</PointDistName>
+        <GravityPointLoadCount>0</GravityPointLoadCount>
+        <MomentPointLoadCount>0</MomentPointLoadCount>
+        <GravityPointLoadList />
+        <MomentPointLoadList />
+        <GravityPointLoadImageVisiblitity>Collapsed</GravityPointLoadImageVisiblitity>
+        <MomentPointLoadImageVisiblitity>Collapsed</MomentPointLoadImageVisiblitity>
+        <SlopedLoadCount>0</SlopedLoadCount>
+        <IsLoadPresent>false</IsLoadPresent>
+        <SlopedLoadList />
+        <SelectedStrengthModifier>1</SelectedStrengthModifier>
+        <SelectedDeflectionModifier>0.7</SelectedDeflectionModifier>
+        <SelectedCantilever>2 x Cantilever</SelectedCantilever>
+        <IsMoreThanOneInflectionPointExists>false</IsMoreThanOneInflectionPointExists>
+        <IsConnectionEnable>true</IsConnectionEnable>
+        <Orientation>Horizontal</Orientation>
+        <OrientationAngle>90</OrientationAngle>
+        <TBaHorizontalAlignment>Right</TBaHorizontalAlignment>
+        <FlexBracingInput>
+          <BeamMode>WallStudMode</BeamMode>
+          <SelectedLeftSpan>None</SelectedLeftSpan>
+          <SelectedRightSpan>None</SelectedRightSpan>
+          <SelectedRightCantilever>None</SelectedRightCantilever>
+          <SelectedLeftCantilever>None</SelectedLeftCantilever>
+          <SelectedCenterSpan>None</SelectedCenterSpan>
+          <SelectedCmFlexuralAxial>60 in</SelectedCmFlexuralAxial>
+          <SelectedR1ConnectorValue>Base Track</SelectedR1ConnectorValue>
+          <SelectedR2ConnectorValue>SCB/MSCB (By-Pass Slide)</SelectedR2ConnectorValue>
+          <SelectedR3ConnectorValue>SCB/MSCB (By-Pass Slide)</SelectedR3ConnectorValue>
+          <SelectedR4ConnectorValue>SCB/MSCB (By-Pass Slide)</SelectedR4ConnectorValue>
+          <SelectedBraceSettings>1-Setting</SelectedBraceSettings>
+          <SelectedUniformLoadSettings>true</SelectedUniformLoadSettings>
+          <SelectedTwoPercentRule>false</SelectedTwoPercentRule>
+        </FlexBracingInput>
+        <DistortionalBucklingInput>
+          <LeftSpanKPhiFlexure>0</LeftSpanKPhiFlexure>
+          <LeftSpanKPhiAxial>0</LeftSpanKPhiAxial>
+          <SelectedLeftSpanLm>None</SelectedLeftSpanLm>
+          <LeftCantileverKPhiFlexure>0</LeftCantileverKPhiFlexure>
+          <LeftCantileverKPhiAxial>0</LeftCantileverKPhiAxial>
+          <SelectedLeftCantileverLm>None</SelectedLeftCantileverLm>
+          <RightSpanKPhiFlexure>0</RightSpanKPhiFlexure>
+          <RightSpanKPhiAxial>0</RightSpanKPhiAxial>
+          <SelectedRightSpanLm>None</SelectedRightSpanLm>
+          <RightCantileverKPhiFlexure>0</RightCantileverKPhiFlexure>
+          <RightCantileverKPhiAxial>0</RightCantileverKPhiAxial>
+          <SelectedRightCantileverLm>None</SelectedRightCantileverLm>
+          <CenterSpanKPhiFlexure>0</CenterSpanKPhiFlexure>
+          <CenterSpanKPhiAxial>0</CenterSpanKPhiAxial>
+          <SelectedCenterSpanLm>None</SelectedCenterSpanLm>
+        </DistortionalBucklingInput>
+        <BearingLengthInput>
+          <SelectedR1>1.0 in</SelectedR1>
+          <SelectedR4>1.0 in</SelectedR4>
+          <SelectedR2>1.0 in</SelectedR2>
+          <SelectedR3>1.0 in</SelectedR3>
+          <IsR1Punched>false</IsR1Punched>
+          <IsR2Punched>false</IsR2Punched>
+          <IsR3Punched>false</IsR3Punched>
+          <IsR4Punched>false</IsR4Punched>
+        </BearingLengthInput>
+        <TorsionInput>
+          <LeftSpan>0</LeftSpan>
+          <IsChecked>false</IsChecked>
+          <LeftCantilever>0</LeftCantilever>
+          <RightSpan>0</RightSpan>
+          <RightCantilever>0</RightCantilever>
+          <CenterSpan>0</CenterSpan>
+        </TorsionInput>
+        <AxialLoadInput>
+          <SelectedInterConnectionSpacing>6 in</SelectedInterConnectionSpacing>
+          <RepeatLoad>false</RepeatLoad>
+          <KyLyEqualsKtLt>false</KyLyEqualsKtLt>
+          <LeftCantilever>0</LeftCantilever>
+          <RightCantilever>0</RightCantilever>
+          <LeftSpan>0</LeftSpan>
+          <RightSpan>0</RightSpan>
+          <CenterSpan>0</CenterSpan>
+          <IsGravityLoadApplied>false</IsGravityLoadApplied>
+          <SelectedLeftSpanKtLt>None</SelectedLeftSpanKtLt>
+          <SelectedLeftCantileverKyLy>None</SelectedLeftCantileverKyLy>
+          <SelectedLeftCantileverKtLt>None</SelectedLeftCantileverKtLt>
+          <SelectedRightSpanKtLt>None</SelectedRightSpanKtLt>
+          <SelectedRightCantileverKyLy>None</SelectedRightCantileverKyLy>
+          <SelectedRightCantileverKtLt>None</SelectedRightCantileverKtLt>
+          <SelectedCenterSpanKyLy>None</SelectedCenterSpanKyLy>
+          <SelectedCenterSpanKtLt>None</SelectedCenterSpanKtLt>
+        </AxialLoadInput>
+        <AxialImageVisibility>Collapsed</AxialImageVisibility>
+        <ChangedPropertyName>IsBeamConnectorOrAnchorageChange</ChangedPropertyName>
+        <Bracing>60</Bracing>
+        <UniformLoad>20</UniformLoad>
+        <UniformGravityLoad>0</UniformGravityLoad>
+        <BracingText>60 in</BracingText>
+        <Spacing>16</Spacing>
+        <SpacingText>16 in</SpacingText>
+        <StartColumn>0</StartColumn>
+        <ColumnSpan>7</ColumnSpan>
+        <IsCloning>false</IsCloning>
+        <AxialKText>y</AxialKText>
+        <AxialLText>y</AxialLText>
+        <IsAnyManualASDUniformLoadApplied>false</IsAnyManualASDUniformLoadApplied>
+        <KLTextBoxEnabled>false</KLTextBoxEnabled>
+        <KLTopCantTextBoxEnabled>false</KLTopCantTextBoxEnabled>
+        <KLTopSpanTextBoxEnabled>false</KLTopSpanTextBoxEnabled>
+        <KLBottomCantTextBoxEnabled>false</KLBottomCantTextBoxEnabled>
+        <KLBottomSpanTextBoxEnabled>false</KLBottomSpanTextBoxEnabled>
+        <KTTextBoxEnabled>false</KTTextBoxEnabled>
+        <KTTopCantTextBoxEnabled>false</KTTopCantTextBoxEnabled>
+        <KTTopSpanTextBoxEnabled>false</KTTopSpanTextBoxEnabled>
+        <KTBottomCantTextBoxEnabled>false</KTBottomCantTextBoxEnabled>
+        <KTBottomSpanTextBoxEnabled>false</KTBottomSpanTextBoxEnabled>
+        <IsPointsLoadBearingLengthShowing>Visible</IsPointsLoadBearingLengthShowing>
+        <IsGravityPointsLoadBearingLengthShowing>Visible</IsGravityPointsLoadBearingLengthShowing>
+        <IsMomentsPointsLoadBearingLengthShowing>Visible</IsMomentsPointsLoadBearingLengthShowing>
+        <BeamConnectorTypeSettingR1>pin</BeamConnectorTypeSettingR1>
+        <BeamConnectorHTypeSettingR1>pin</BeamConnectorHTypeSettingR1>
+        <BeamConnectorTypeSettingR2>roller</BeamConnectorTypeSettingR2>
+        <BeamConnectorHTypeSettingR2>roller</BeamConnectorHTypeSettingR2>
+        <BeamConnectorTypeSettingR3>roller</BeamConnectorTypeSettingR3>
+        <BeamConnectorHTypeSettingR3>roller</BeamConnectorHTypeSettingR3>
+        <BeamConnectorTypeSettingR4>roller</BeamConnectorTypeSettingR4>
+        <BeamConnectorHTypeSettingR4>roller</BeamConnectorHTypeSettingR4>
+        <BeamAnchorageTypeSettingR1 />
+        <BeamAnchorageHTypeSettingR1 />
+        <BeamAnchorageTypeSettingR2 />
+        <BeamAnchorageHTypeSettingR2 />
+        <BeamAnchorageTypeSettingR3 />
+        <BeamAnchorageHTypeSettingR3 />
+        <BeamAnchorageTypeSettingR4 />
+        <BeamAnchorageHTypeSettingR4 />
+        <IsBeamConnectorOrAnchorageChange>true</IsBeamConnectorOrAnchorageChange>
+        <IsConnectorChange>false</IsConnectorChange>
+        <IsAnyConnectionItem_Selected>false</IsAnyConnectionItem_Selected>
+        <SelectedBeamConnectors>
+          <SelectedConnector_R1>
+            <canPxUpdate>true</canPxUpdate>
+            <Title>SSC2.25 Min (3#10) (44%)</Title>
+            <HasChildren>false</HasChildren>
+            <IsSelectable>true</IsSelectable>
+            <RootModel>SSCSideAttached</RootModel>
+            <ModelType>SSCSideAttached</ModelType>
+            <ModelID>SSC2.25</ModelID>
+            <NoOfScrews>0</NoOfScrews>
+            <F2>0</F2>
+            <F3>0</F3>
+            <F2F3_ASD>0</F2F3_ASD>
+            <F2F3_LRFD>0</F2F3_LRFD>
+            <F2F3_ServiceLimit>0</F2F3_ServiceLimit>
+            <F4>225</F4>
+            <StressIndex>0.44444444444444442</StressIndex>
+            <Gauge>43 mil (18 ga.)</Gauge>
+            <AllowableLoad_BaseTrack>0</AllowableLoad_BaseTrack>
+            <AllowableLoad_SlipTrack>0</AllowableLoad_SlipTrack>
+            <ksi_SlipTrack>0</ksi_SlipTrack>
+            <AllowableLoad_SlottedTrack>0</AllowableLoad_SlottedTrack>
+            <ksi_SlottedTrack>0</ksi_SlottedTrack>
+            <ConnectorType>SSC2.25 Min (3#10)</ConnectorType>
+            <IsByOthers>false</IsByOthers>
+            <NoOfConnectors>0</NoOfConnectors>
+            <P>0</P>
+            <Px>0</Px>
+            <Py>0</Py>
+            <IsConnectorSelected>true</IsConnectorSelected>
+            <F2_F3_Applied>0</F2_F3_Applied>
+            <F4_Applied>0</F4_Applied>
+            <IsExpanded>false</IsExpanded>
+            <IsSelected>true</IsSelected>
+          </SelectedConnector_R1>
+          <SelectedConnector_R2>
+            <canPxUpdate>true</canPxUpdate>
+            <Title>SSC2.25 Min (3#10) (44%)</Title>
+            <HasChildren>false</HasChildren>
+            <IsSelectable>true</IsSelectable>
+            <RootModel>SSCSideAttached</RootModel>
+            <ModelType>SSCSideAttached</ModelType>
+            <ModelID>SSC2.25</ModelID>
+            <NoOfScrews>0</NoOfScrews>
+            <F2>0</F2>
+            <F3>0</F3>
+            <F2F3_ASD>0</F2F3_ASD>
+            <F2F3_LRFD>0</F2F3_LRFD>
+            <F2F3_ServiceLimit>0</F2F3_ServiceLimit>
+            <F4>225</F4>
+            <StressIndex>0.44444444444444442</StressIndex>
+            <Gauge>43 mil (18 ga.)</Gauge>
+            <AllowableLoad_BaseTrack>0</AllowableLoad_BaseTrack>
+            <AllowableLoad_SlipTrack>0</AllowableLoad_SlipTrack>
+            <ksi_SlipTrack>0</ksi_SlipTrack>
+            <AllowableLoad_SlottedTrack>0</AllowableLoad_SlottedTrack>
+            <ksi_SlottedTrack>0</ksi_SlottedTrack>
+            <ConnectorType>SSC2.25 Min (3#10)</ConnectorType>
+            <IsByOthers>false</IsByOthers>
+            <NoOfConnectors>0</NoOfConnectors>
+            <P>0</P>
+            <Px>0</Px>
+            <Py>0</Py>
+            <IsConnectorSelected>true</IsConnectorSelected>
+            <F2_F3_Applied>0</F2_F3_Applied>
+            <F4_Applied>0</F4_Applied>
+            <IsExpanded>false</IsExpanded>
+            <IsSelected>true</IsSelected>
+          </SelectedConnector_R2>
+          <SelectedConnector_R3>
+            <canPxUpdate>true</canPxUpdate>
+            <Title>SSC2.25 Min (3#10) (0%)</Title>
+            <HasChildren>false</HasChildren>
+            <IsSelectable>true</IsSelectable>
+            <RootModel>SSCSideAttached</RootModel>
+            <ModelType>SSCSideAttached</ModelType>
+            <ModelID>SSC2.25</ModelID>
+            <NoOfScrews>0</NoOfScrews>
+            <F2>0</F2>
+            <F3>0</F3>
+            <F2F3_ASD>0</F2F3_ASD>
+            <F2F3_LRFD>0</F2F3_LRFD>
+            <F2F3_ServiceLimit>0</F2F3_ServiceLimit>
+            <F4>225</F4>
+            <StressIndex>0</StressIndex>
+            <Gauge>43 mil (18 ga.)</Gauge>
+            <AllowableLoad_BaseTrack>0</AllowableLoad_BaseTrack>
+            <AllowableLoad_SlipTrack>0</AllowableLoad_SlipTrack>
+            <ksi_SlipTrack>0</ksi_SlipTrack>
+            <AllowableLoad_SlottedTrack>0</AllowableLoad_SlottedTrack>
+            <ksi_SlottedTrack>0</ksi_SlottedTrack>
+            <ConnectorType>SSC2.25 Min (3#10)</ConnectorType>
+            <IsByOthers>false</IsByOthers>
+            <NoOfConnectors>0</NoOfConnectors>
+            <P>0</P>
+            <Px>0</Px>
+            <Py>0</Py>
+            <IsConnectorSelected>true</IsConnectorSelected>
+            <F2_F3_Applied>0</F2_F3_Applied>
+            <F4_Applied>0</F4_Applied>
+            <IsExpanded>false</IsExpanded>
+            <IsSelected>true</IsSelected>
+          </SelectedConnector_R3>
+          <SelectedConnector_R4>
+            <canPxUpdate>true</canPxUpdate>
+            <Title>SSC2.25 Min (3#10) (0%)</Title>
+            <HasChildren>false</HasChildren>
+            <IsSelectable>true</IsSelectable>
+            <RootModel>SSCSideAttached</RootModel>
+            <ModelType>SSCSideAttached</ModelType>
+            <ModelID>SSC2.25</ModelID>
+            <NoOfScrews>0</NoOfScrews>
+            <F2>0</F2>
+            <F3>0</F3>
+            <F2F3_ASD>0</F2F3_ASD>
+            <F2F3_LRFD>0</F2F3_LRFD>
+            <F2F3_ServiceLimit>0</F2F3_ServiceLimit>
+            <F4>225</F4>
+            <StressIndex>0</StressIndex>
+            <Gauge>43 mil (18 ga.)</Gauge>
+            <AllowableLoad_BaseTrack>0</AllowableLoad_BaseTrack>
+            <AllowableLoad_SlipTrack>0</AllowableLoad_SlipTrack>
+            <ksi_SlipTrack>0</ksi_SlipTrack>
+            <AllowableLoad_SlottedTrack>0</AllowableLoad_SlottedTrack>
+            <ksi_SlottedTrack>0</ksi_SlottedTrack>
+            <ConnectorType>SSC2.25 Min (3#10)</ConnectorType>
+            <IsByOthers>false</IsByOthers>
+            <NoOfConnectors>0</NoOfConnectors>
+            <P>0</P>
+            <Px>0</Px>
+            <Py>0</Py>
+            <IsConnectorSelected>true</IsConnectorSelected>
+            <F2_F3_Applied>0</F2_F3_Applied>
+            <F4_Applied>0</F4_Applied>
+            <IsExpanded>false</IsExpanded>
+            <IsSelected>true</IsSelected>
+          </SelectedConnector_R4>
+        </SelectedBeamConnectors>
+        <IsNeedToPreservePreviousSelection_BeamConnector>false</IsNeedToPreservePreviousSelection_BeamConnector>
+        <IsNeedToInvokeRefreshConnectorBinding>true</IsNeedToInvokeRefreshConnectorBinding>
+        <IsNeedToInvokeBeamCalculator>true</IsNeedToInvokeBeamCalculator>
+        <IsRefreshConnectorBindingNotInvokedFromPointLoad>true</IsRefreshConnectorBindingNotInvokedFromPointLoad>
+        <IsRefreshConnectorBindingNotInvokedFromSpanChanged>true</IsRefreshConnectorBindingNotInvokedFromSpanChanged>
+        <SelectedWindModule />
+        <SelectedLoadCondition>Windward (4)</SelectedLoadCondition>
+        <TOParaPet />
+        <SelectedWindModuleSpan />
+        <SelectedWindModuleCantilever />
+        <TOParapetHeight />
+        <IsImportedFromWindModule>false</IsImportedFromWindModule>
+        <IsImportedFromWindModuleEnabled>false</IsImportedFromWindModuleEnabled>
+        <IsParapetChecked>false</IsParapetChecked>
+        <IsConnectorR1Fail>false</IsConnectorR1Fail>
+        <IsConnectorR2Fail>false</IsConnectorR2Fail>
+        <IsConnectorR3Fail>false</IsConnectorR3Fail>
+        <IsConnectorR4Fail>false</IsConnectorR4Fail>
+        <IsR1ConnectorVisible>true</IsR1ConnectorVisible>
+        <IsR2ConnectorVisible>true</IsR2ConnectorVisible>
+        <IsR3ConnectorVisible>false</IsR3ConnectorVisible>
+        <IsR4ConnectorVisible>false</IsR4ConnectorVisible>
+      </beamViewModel>
+      <CommonViewModel>
+        <ModelName>CommonControlModel</ModelName>
+        <LengthConversion>1</LengthConversion>
+        <SpanConversion>1</SpanConversion>
+        <UniformLoadConversion>1</UniformLoadConversion>
+        <StressConversion>1</StressConversion>
+        <MomentConversion>1</MomentConversion>
+        <MomentConversion2>1</MomentConversion2>
+        <ForceConversion>1</ForceConversion>
+        <PressureConversion>1</PressureConversion>
+        <BigUniformLoadConversion>1</BigUniformLoadConversion>
+        <UnifTorsionConversion>1</UnifTorsionConversion>
+        <TorqueConversion>1</TorqueConversion>
+        <IsLoaded>false</IsLoaded>
+        <IsPunched>true</IsPunched>
+        <IsSpanChangeComplete>true</IsSpanChangeComplete>
+        <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+        <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+        <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+        <LengthUnit>in</LengthUnit>
+        <FcUnit>ksi</FcUnit>
+        <ThicknessUnit>mils</ThicknessUnit>
+        <IsCustomizeName>false</IsCustomizeName>
+        <IsModalNameChanged>false</IsModalNameChanged>
+        <StressUnit>ksi</StressUnit>
+        <MomentUnit>ft-lb</MomentUnit>
+        <MomentUnit2>in-k</MomentUnit2>
+        <UniformLoadUnit>lb/ft</UniformLoadUnit>
+        <UniformLoadBeamUnit>lb/ft</UniformLoadBeamUnit>
+        <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+        <ForceUnit>lb</ForceUnit>
+        <BigForceUnit>kips</BigForceUnit>
+        <PressureUnit>psf</PressureUnit>
+        <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+        <SelectedIndex>0</SelectedIndex>
+        <SpanUnit>ft</SpanUnit>
+        <KPhiUnit>lb-in/in</KPhiUnit>
+        <TriAreaUnit>ft^2</TriAreaUnit>
+        <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+        <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+        <TensionUnit>lb/Strap</TensionUnit>
+        <LengthContentUnit>Length (ft)</LengthContentUnit>
+        <HeightContentUnit>Height (ft)</HeightContentUnit>
+        <VContentUnit>V (lb)</VContentUnit>
+        <IsEnable>true</IsEnable>
+        <IsCalculationNeed>true</IsCalculationNeed>
+        <SkipCalculations>false</SkipCalculations>
+        <HasError>Visible</HasError>
+        <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+        <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+        <SelectedInterConnectionSpacing>12 in</SelectedInterConnectionSpacing>
+        <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+        <ConnectionLoadModifier>1</ConnectionLoadModifier>
+        <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+        <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+        <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+        <SelectedProtool>X-Brace Design</SelectedProtool>
+        <ShowSimpsonLogo>true</ShowSimpsonLogo>
+        <SelectedSection0>600</SelectedSection0>
+        <IsOpenFromFile>false</IsOpenFromFile>
+        <IsOpenFromJobFile_Connector>false</IsOpenFromJobFile_Connector>
+        <IsOpenFromJobFile_FloorJoistConnector>false</IsOpenFromJobFile_FloorJoistConnector>
+        <SelectedType>AISI S201 Standard</SelectedType>
+        <SelectedSection1>S200</SelectedSection1>
+        <ICSListVisibility>Collapsed</ICSListVisibility>
+        <SheathParamVisibility>Collapsed</SheathParamVisibility>
+        <SectionNameVisibility>Collapsed</SectionNameVisibility>
+        <HssListVisibility>Collapsed</HssListVisibility>
+        <DisplayScreenPropertiesVisibility>Visible</DisplayScreenPropertiesVisibility>
+        <SelectedhsssectionListValue>HSS6X6X1/4</SelectedhsssectionListValue>
+        <IsSectionTypeEnable>true</IsSectionTypeEnable>
+        <SectionVisibility>Visible</SectionVisibility>
+        <SectionCustomVisibility>Visible</SectionCustomVisibility>
+        <CustomVisibility>Visible</CustomVisibility>
+        <CustomWindoeButtonVisibility>Collapsed</CustomWindoeButtonVisibility>
+        <SelectedSection2>-54</SelectedSection2>
+        <SelectedMainFy>33</SelectedMainFy>
+        <CodeYearLabel>Code Year</CodeYearLabel>
+        <SectionName>X-Brace</SectionName>
+        <CodeYear>2016</CodeYear>
+        <StrCodeYear>2016</StrCodeYear>
+        <IncludedConnectorOutput>true</IncludedConnectorOutput>
+        <IncludedRosConnectorOutput>false</IncludedRosConnectorOutput>
+        <IgnoreColdWork>false</IgnoreColdWork>
+        <Punched>IsPunched</Punched>
+        <SelectedhssSection0Values>HSS</SelectedhssSection0Values>
+        <SelectedhssSection1Values>Strong</SelectedhssSection1Values>
+        <SectionTypeSetting>AISI</SectionTypeSetting>
+        <IsBuiltUpShowButtonVisible>false</IsBuiltUpShowButtonVisible>
+        <SectionDesignation>C Stud</SectionDesignation>
+        <IsMemberSelectorEnabled>false</IsMemberSelectorEnabled>
+      </CommonViewModel>
+      <XBraceViewModel>
+        <ModelName>XBraceModel</ModelName>
+        <LengthConversion>1</LengthConversion>
+        <SpanConversion>1</SpanConversion>
+        <UniformLoadConversion>1</UniformLoadConversion>
+        <StressConversion>1</StressConversion>
+        <MomentConversion>1</MomentConversion>
+        <MomentConversion2>1</MomentConversion2>
+        <ForceConversion>1</ForceConversion>
+        <PressureConversion>1</PressureConversion>
+        <BigUniformLoadConversion>1</BigUniformLoadConversion>
+        <UnifTorsionConversion>1</UnifTorsionConversion>
+        <TorqueConversion>1</TorqueConversion>
+        <IsLoaded>true</IsLoaded>
+        <IsPunched>true</IsPunched>
+        <IsSpanChangeComplete>true</IsSpanChangeComplete>
+        <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+        <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+        <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+        <LengthUnit>in</LengthUnit>
+        <FcUnit>ksi</FcUnit>
+        <ThicknessUnit>mils</ThicknessUnit>
+        <Name>Model</Name>
+        <MaskedModelName>X-Brace 2</MaskedModelName>
+        <IsCustomizeName>false</IsCustomizeName>
+        <IsModalNameChanged>false</IsModalNameChanged>
+        <StressUnit>ksi</StressUnit>
+        <MomentUnit>ft-lb</MomentUnit>
+        <MomentUnit2>in-k</MomentUnit2>
+        <UniformLoadUnit>lb/ft</UniformLoadUnit>
+        <UniformLoadBeamUnit>lb/ft</UniformLoadBeamUnit>
+        <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+        <ForceUnit>lb</ForceUnit>
+        <BigForceUnit>kips</BigForceUnit>
+        <PressureUnit>psf</PressureUnit>
+        <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+        <SelectedIndex>2</SelectedIndex>
+        <SpanUnit>ft</SpanUnit>
+        <KPhiUnit>lb-in/in</KPhiUnit>
+        <TriAreaUnit>ft^2</TriAreaUnit>
+        <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+        <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+        <TensionUnit>lb/Strap</TensionUnit>
+        <LengthContentUnit>Length (ft)</LengthContentUnit>
+        <HeightContentUnit>Height (ft)</HeightContentUnit>
+        <VContentUnit>V (lb)</VContentUnit>
+        <IsEnable>false</IsEnable>
+        <IsCalculationNeed>true</IsCalculationNeed>
+        <SkipCalculations>false</SkipCalculations>
+        <HasError>Collapsed</HasError>
+        <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+        <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+        <SelectedInterConnectionSpacing>12</SelectedInterConnectionSpacing>
+        <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+        <ConnectionLoadModifier>1</ConnectionLoadModifier>
+        <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+        <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+        <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+        <InputMode>LoadData</InputMode>
+        <LoadInput>
+          <SelectedStrengthCheckMultiplier>1</SelectedStrengthCheckMultiplier>
+          <SelectedSeismicIncreaseFactor>1.0</SelectedSeismicIncreaseFactor>
+          <VWind>1500</VWind>
+          <VSeismic>0</VSeismic>
+          <SelectedCodeReference>IBC 2012</SelectedCodeReference>
+        </LoadInput>
+        <StrapInput>
+          <SelectedSide>1</SelectedSide>
+          <SelectedFy>33 ksi</SelectedFy>
+          <SelectedWidth>6 in</SelectedWidth>
+          <SelectedDesignThickness>0.0451 in</SelectedDesignThickness>
+          <SelectedFu>65 ksi</SelectedFu>
+          <SelectedNetWidth>5.5 in</SelectedNetWidth>
+        </StrapInput>
+        <ChordInput>
+          <AdditionalAxialLoads>0</AdditionalAxialLoads>
+          <AdditionalMoment>0</AdditionalMoment>
+          <ShowChordStrength>false</ShowChordStrength>
+          <SelectedAxialBracing>None</SelectedAxialBracing>
+          <SelectedFlexuralBracing>Full</SelectedFlexuralBracing>
+          <KPhi>0</KPhi>
+          <SelectedLm>None</SelectedLm>
+        </ChordInput>
+        <StrapConnectionInput>
+          <TopStrapConnection>
+            <SelectedConnectionCapacity>263</SelectedConnectionCapacity>
+            <SelectedConnectionCapacityUnits>lb/Fasteners</SelectedConnectionCapacityUnits>
+            <PureTension>false</PureTension>
+            <VericalandHorizontal>true</VericalandHorizontal>
+          </TopStrapConnection>
+          <BottomStrapConnection>
+            <SelectedConnectionCapacity>263</SelectedConnectionCapacity>
+            <SelectedConnectionCapacityUnits>lb/Fasteners</SelectedConnectionCapacityUnits>
+            <PureTension>false</PureTension>
+            <VericalandHorizontal>true</VericalandHorizontal>
+          </BottomStrapConnection>
+          <TopConnection>
+            <AT>0</AT>
+            <PTorVHTop>Vert. and Horiz</PTorVHTop>
+            <ConnTypeTop>Generic Fasteners</ConnTypeTop>
+            <VaTopText>#10 43-mil (33 ksi) Pa = 263</VaTopText>
+            <VaTop>263</VaTop>
+          </TopConnection>
+          <BottomConnection>
+            <AT>0</AT>
+            <PTorVHBott>Vert. and Horiz</PTorVHBott>
+            <ConnTypeBott>Generic Fasteners</ConnTypeBott>
+            <VaBott>263</VaBott>
+            <VaBottText>#10 43-mil (33 ksi) Pa = 263</VaBottText>
+          </BottomConnection>
+        </StrapConnectionInput>
+        <SPLGBeamer>
+          <LengthConversion>1</LengthConversion>
+          <SpanConversion>0</SpanConversion>
+          <UniformLoadConversion>0</UniformLoadConversion>
+          <StressConversion>0</StressConversion>
+          <MomentConversion>0</MomentConversion>
+          <MomentConversion2>0</MomentConversion2>
+          <ForceConversion>0</ForceConversion>
+          <PressureConversion>0</PressureConversion>
+          <BigUniformLoadConversion>0</BigUniformLoadConversion>
+          <UnifTorsionConversion>0</UnifTorsionConversion>
+          <TorqueConversion>0</TorqueConversion>
+          <IsLoaded>false</IsLoaded>
+          <IsPunched>true</IsPunched>
+          <IsSpanChangeComplete>true</IsSpanChangeComplete>
+          <IsTopOverhangChangeComplete>true</IsTopOverhangChangeComplete>
+          <IsBottomOverhangChangeComplete>true</IsBottomOverhangChangeComplete>
+          <WWOInterconnectionSpacingUnit>in (o.c. interconnection)</WWOInterconnectionSpacingUnit>
+          <LengthUnit>in</LengthUnit>
+          <FcUnit>ksi</FcUnit>
+          <ThicknessUnit>mils</ThicknessUnit>
+          <IsCustomizeName>false</IsCustomizeName>
+          <IsModalNameChanged>false</IsModalNameChanged>
+          <StressUnit>ksi</StressUnit>
+          <MomentUnit>ft-lb</MomentUnit>
+          <MomentUnit2>in-k</MomentUnit2>
+          <UniformLoadUnit>lb/ft</UniformLoadUnit>
+          <UniformLoadBeamUnit>lb/ft</UniformLoadBeamUnit>
+          <UniformLoadBeamImageUnit>lb/ft</UniformLoadBeamImageUnit>
+          <ForceUnit>lb</ForceUnit>
+          <BigForceUnit>kips</BigForceUnit>
+          <PressureUnit>psf</PressureUnit>
+          <WallConnectionpPressureUnit>plf</WallConnectionpPressureUnit>
+          <SelectedIndex>0</SelectedIndex>
+          <SpanUnit>ft</SpanUnit>
+          <KPhiUnit>lb-in/in</KPhiUnit>
+          <TriAreaUnit>ft^2</TriAreaUnit>
+          <UnifTorsionUnit>in-lb/in</UnifTorsionUnit>
+          <ConcTorqueUnit>in-lb</ConcTorqueUnit>
+          <TensionUnit>lb/Strap</TensionUnit>
+          <LengthContentUnit>Length (ft)</LengthContentUnit>
+          <HeightContentUnit>Height (ft)</HeightContentUnit>
+          <VContentUnit>V (lb)</VContentUnit>
+          <IsEnable>true</IsEnable>
+          <IsCalculationNeed>true</IsCalculationNeed>
+          <SkipCalculations>false</SkipCalculations>
+          <HasError>Collapsed</HasError>
+          <SelectedLgBeamerConfiguration>Single</SelectedLgBeamerConfiguration>
+          <SelectedSectionType>AISI S201 Standard</SelectedSectionType>
+          <SelectedInterConnectionSpacing>12</SelectedInterConnectionSpacing>
+          <SelectedSheathingParameter>1/2 inch Gypsum Sheathing, No.6 Screws</SelectedSheathingParameter>
+          <ConnectionLoadModifier>1</ConnectionLoadModifier>
+          <WallDeadLoadIB6>13.33</WallDeadLoadIB6>
+          <IncludedConnectorOutput_cv>true</IncludedConnectorOutput_cv>
+          <IncludedRosConnectorOutput_cv>false</IncludedRosConnectorOutput_cv>
+          <ReturnToButtonControlClick>UL</ReturnToButtonControlClick>
+          <Strength>Strength100</Strength>
+          <Deflection>Deflection100</Deflection>
+        </SPLGBeamer>
+        <FyContentUnit>Fy (ksi)</FyContentUnit>
+        <WidthContentUnit>Width (in)</WidthContentUnit>
+        <DesignThicknessContentUnit>Design Thickness (in)</DesignThicknessContentUnit>
+        <FuContentUnit>Fu (ksi)</FuContentUnit>
+        <HDNameList>
+          <ListItem>
+            <Name>S/HDU4 - 33</Name>
+            <Value>1</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - 43</Name>
+            <Value>2</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - 54</Name>
+            <Value>3</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 33</Name>
+            <Value>4</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 43</Name>
+            <Value>5</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 54</Name>
+            <Value>6</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - 68</Name>
+            <Value>7</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 33</Name>
+            <Value>8</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 43</Name>
+            <Value>9</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 54</Name>
+            <Value>10</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 68</Name>
+            <Value>11</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - 97</Name>
+            <Value>12</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 43</Name>
+            <Value>13</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 54</Name>
+            <Value>14</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 68</Name>
+            <Value>15</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - 97</Name>
+            <Value>16</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - (2) 33</Name>
+            <Value>17</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - (2) 43</Name>
+            <Value>18</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU4 - (2) 54</Name>
+            <Value>19</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - (2) 33</Name>
+            <Value>20</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - (2) 43</Name>
+            <Value>21</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU6 - (2) 54</Name>
+            <Value>22</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - (2) 33</Name>
+            <Value>23</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - (2) 43</Name>
+            <Value>24</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU9 - (2) 54</Name>
+            <Value>25</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - (2) 33</Name>
+            <Value>26</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - (2) 43</Name>
+            <Value>27</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 - (2) 54</Name>
+            <Value>28</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 Hvy Hex - (2) 43</Name>
+            <Value>29</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HDU11 Hvy Hex - (2) 54</Name>
+            <Value>30</Value>
+          </ListItem>
+          <ListItem>
+            <Name>DTT1Z-33</Name>
+            <Value>31</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/LTT20 - 33</Name>
+            <Value>32</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/DTT2Z - (2) 33</Name>
+            <Value>33</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/DTT2Z -33</Name>
+            <Value>34</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/DTT2Z -43</Name>
+            <Value>35</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT4 - (2) 33</Name>
+            <Value>36</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT4-33</Name>
+            <Value>37</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT5 - (2) 43</Name>
+            <Value>38</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT5 - 43</Name>
+            <Value>39</Value>
+          </ListItem>
+          <ListItem>
+            <Name>HTT5 - 54</Name>
+            <Value>40</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8B - (2) 33</Name>
+            <Value>41</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8B - (2) 43</Name>
+            <Value>42</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8B - (2) 54</Name>
+            <Value>43</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8S - (2) 33</Name>
+            <Value>44</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8S - (2) 43</Name>
+            <Value>45</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD8S - (2) 54</Name>
+            <Value>46</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10B - (2) 33</Name>
+            <Value>47</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10B - (2) 43</Name>
+            <Value>48</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10B - (2) 54</Name>
+            <Value>49</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10S - (2) 33</Name>
+            <Value>50</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10S - (2) 43</Name>
+            <Value>51</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD10S - (2) 54</Name>
+            <Value>52</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15B - (2) 43</Name>
+            <Value>53</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15B - (2) 54</Name>
+            <Value>54</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15S - (2) 43</Name>
+            <Value>55</Value>
+          </ListItem>
+          <ListItem>
+            <Name>S/HD15S - (2) 54</Name>
+            <Value>56</Value>
+          </ListItem>
+          <ListItem>
+            <Name>None</Name>
+            <Value>0</Value>
+          </ListItem>
+        </HDNameList>
+        <SimpleShearwallDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="HTT">
+            <HoldDownandTie SortOrder="36" Chordmils="HTT4 - (2) 33" PhiTn="6675" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4395" Heighth0="12.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="37" Chordmils="HTT4-33" PhiTn="4770" DeflatPhiTn="0.187" DeflatAsd="0" Ta="3180" Heighth0="12.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="38" Chordmils="HTT5 - (2) 43" PhiTn="6970" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4670" Heighth0="16" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="39" Chordmils="HTT5 - 43" PhiTn="6505" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4240" Heighth0="16" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="40" Chordmils="HTT5 - 54" PhiTn="6425" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4150" Heighth0="16" RodDiameter="0.625" />
+          </StackedXBracesDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="SDTT">
+            <HoldDownandTie SortOrder="33" Chordmils="S/DTT2Z - (2) 33" PhiTn="2430" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1735" Heighth0="6.93" RodDiameter="0.5" />
+            <HoldDownandTie SortOrder="34" Chordmils="S/DTT2Z -33" PhiTn="2200" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1570" Heighth0="6.93" RodDiameter="0.5" />
+            <HoldDownandTie SortOrder="35" Chordmils="S/DTT2Z -43" PhiTn="2355" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1685" Heighth0="6.93" RodDiameter="0.5" />
+          </StackedXBracesDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="SHD">
+            <HoldDownandTie SortOrder="47" Chordmils="S/HD10B - (2) 33" PhiTn="8430" DeflatPhiTn="0.124" DeflatAsd="0" Ta="5840" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="48" Chordmils="S/HD10B - (2) 43" PhiTn="11565" DeflatPhiTn="0.120" DeflatAsd="0" Ta="8015" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="49" Chordmils="S/HD10B - (2) 54" PhiTn="19720" DeflatPhiTn="0.230" DeflatAsd="0" Ta="12090" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="50" Chordmils="S/HD10S - (2) 33" PhiTn="11815" DeflatPhiTn="0.192" DeflatAsd="0" Ta="7400" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="51" Chordmils="S/HD10S - (2) 43" PhiTn="17755" DeflatPhiTn="0.124" DeflatAsd="0" Ta="11120" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="52" Chordmils="S/HD10S - (2) 54" PhiTn="19520" DeflatPhiTn="0.145" DeflatAsd="0" Ta="12220" Heighth0="13.5" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="53" Chordmils="S/HD15B - (2) 43" PhiTn="15425" DeflatPhiTn="0.179" DeflatAsd="0" Ta="16020" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="54" Chordmils="S/HD15B - (2) 54" PhiTn="25565" DeflatPhiTn="0.121" DeflatAsd="0" Ta="16020" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="55" Chordmils="S/HD15S - (2) 43" PhiTn="19340" DeflatPhiTn="0.164" DeflatAsd="0" Ta="12110" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="56" Chordmils="S/HD15S - (2) 54" PhiTn="21565" DeflatPhiTn="0.130" DeflatAsd="0" Ta="13500" Heighth0="17" RodDiameter="1" />
+            <HoldDownandTie SortOrder="41" Chordmils="S/HD8B - (2) 33" PhiTn="5620" DeflatPhiTn="0.144" DeflatAsd="0" Ta="3895" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="42" Chordmils="S/HD8B - (2) 43" PhiTn="7710" DeflatPhiTn="0.146" DeflatAsd="0" Ta="5345" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="43" Chordmils="S/HD8B - (2) 54" PhiTn="14280" DeflatPhiTn="0.141" DeflatAsd="0" Ta="8950" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="44" Chordmils="S/HD8S - (2) 33" PhiTn="11715" DeflatPhiTn="0.204" DeflatAsd="0" Ta="7335" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="45" Chordmils="S/HD8S - (2) 43" PhiTn="13975" DeflatPhiTn="0.146" DeflatAsd="0" Ta="8750" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="46" Chordmils="S/HD8S - (2) 54" PhiTn="14145" DeflatPhiTn="0.162" DeflatAsd="0" Ta="8855" Heighth0="11" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="1" Chordmils="S/HDU4 - 33" PhiTn="1795" DeflatPhiTn="0.116" DeflatAsd="0.069" Ta="1195" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="2" Chordmils="S/HDU4 - 43" PhiTn="2670" DeflatPhiTn="0.106" DeflatAsd="0.068" Ta="1780" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="3" Chordmils="S/HDU4 - 54" PhiTn="4080" DeflatPhiTn="0.053" DeflatAsd="0.031" Ta="2550" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="4" Chordmils="S/HDU6 - 33" PhiTn="3590" DeflatPhiTn="0.119" DeflatAsd="0.064" Ta="2390" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="5" Chordmils="S/HDU6 - 43" PhiTn="5270" DeflatPhiTn="0.108" DeflatAsd="0.054" Ta="3295" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="6" Chordmils="S/HDU6 - 54" PhiTn="8160" DeflatPhiTn="0.167" DeflatAsd="0.073" Ta="5100" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="7" Chordmils="S/HDU6 - 68" PhiTn="8915" DeflatPhiTn="0.095" DeflatAsd="0.052" Ta="5570" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="8" Chordmils="S/HDU9 - 33" PhiTn="4570" DeflatPhiTn="0.045" DeflatAsd="0.029" Ta="2855" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="9" Chordmils="S/HDU9 - 43" PhiTn="5960" DeflatPhiTn="0.061" DeflatAsd="0.037" Ta="3725" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="10" Chordmils="S/HDU9 - 54" PhiTn="10805" DeflatPhiTn="0.131" DeflatAsd="0.071" Ta="6750" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="11" Chordmils="S/HDU9 - 68" PhiTn="13370" DeflatPhiTn="0.159" DeflatAsd="0.087" Ta="8355" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="12" Chordmils="S/HDU9 - 97" PhiTn="13370" DeflatPhiTn="0.159" DeflatAsd="0.087" Ta="8355" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="13" Chordmils="S/HDU11 - 43" PhiTn="6765" DeflatPhiTn="0.062" DeflatAsd="0.039" Ta="4225" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="14" Chordmils="S/HDU11 - 54" PhiTn="12265" DeflatPhiTn="0.109" DeflatAsd="0.07" Ta="7665" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="15" Chordmils="S/HDU11 - 68" PhiTn="15450" DeflatPhiTn="0.143" DeflatAsd="0.087" Ta="9655" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="16" Chordmils="S/HDU11 - 97" PhiTn="23880" DeflatPhiTn="0.235" DeflatAsd="0.129" Ta="14925" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="17" Chordmils="S/HDU4 - (2) 33" PhiTn="3705" DeflatPhiTn="0.149" DeflatAsd="0" Ta="2320" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="18" Chordmils="S/HDU4 - (2) 43" PhiTn="6105" DeflatPhiTn="0.190" DeflatAsd="0" Ta="3825" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="19" Chordmils="S/HDU4 - (2) 54" PhiTn="6345" DeflatPhiTn="0.156" DeflatAsd="0" Ta="3970" Heighth0="7.875" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="20" Chordmils="S/HDU6 - (2) 33" PhiTn="8495" DeflatPhiTn="0.250" DeflatAsd="0" Ta="4895" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="21" Chordmils="S/HDU6 - (2) 43" PhiTn="9690" DeflatPhiTn="0.250" DeflatAsd="0" Ta="6125" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="22" Chordmils="S/HDU6 - (2) 54" PhiTn="9785" DeflatPhiTn="0.234" DeflatAsd="0" Ta="6125" Heighth0="10.375" RodDiameter="0.625" />
+            <HoldDownandTie SortOrder="23" Chordmils="S/HDU9 - (2) 33" PhiTn="11125" DeflatPhiTn="0.189" DeflatAsd="0" Ta="6965" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="24" Chordmils="S/HDU9 - (2) 43" PhiTn="15485" DeflatPhiTn="0.250" DeflatAsd="0" Ta="9255" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="25" Chordmils="S/HDU9 - (2) 54" PhiTn="15960" DeflatPhiTn="0.225" DeflatAsd="0" Ta="9990" Heighth0="12.875" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="26" Chordmils="S/HDU11 - (2) 33" PhiTn="11125" DeflatPhiTn="0.189" DeflatAsd="0" Ta="6965" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="27" Chordmils="S/HDU11 - (2) 43" PhiTn="15330" DeflatPhiTn="0.162" DeflatAsd="0" Ta="9595" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="28" Chordmils="S/HDU11 - (2) 54" PhiTn="15460" DeflatPhiTn="0.158" DeflatAsd="0" Ta="9675" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="29" Chordmils="S/HDU11 Hvy Hex - (2) 43" PhiTn="17500" DeflatPhiTn="0.250" DeflatAsd="0" Ta="11100" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="30" Chordmils="S/HDU11 Hvy Hex - (2) 54" PhiTn="19445" DeflatPhiTn="0.243" DeflatAsd="0" Ta="12175" Heighth0="16.625" RodDiameter="0.875" />
+            <HoldDownandTie SortOrder="31" Chordmils="DTT1Z-33" PhiTn="1270" DeflatPhiTn="0.25" DeflatAsd="0" Ta="905" Heighth0="7.125" RodDiameter="0.375" />
+          </StackedXBracesDataHoldDownandTieData>
+          <StackedXBracesDataHoldDownandTieData type="SLTT">
+            <HoldDownandTie SortOrder="32" Chordmils="S/LTT20 - 33" PhiTn="1890" DeflatPhiTn="0.250" DeflatAsd="0" Ta="1200" Heighth0="20" RodDiameter="0.5" />
+          </StackedXBracesDataHoldDownandTieData>
+        </SimpleShearwallDataHoldDownandTieData>
+        <LrodItemSource>
+          <ListItem>
+            <Unit />
+            <Name>4 in</Name>
+            <Value>4</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>8 in</Name>
+            <Value>8</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>10 in</Name>
+            <Value>10</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>12 in</Name>
+            <Value>12</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>16 in</Name>
+            <Value>16</Value>
+          </ListItem>
+          <ListItem>
+            <Unit />
+            <Name>18 in</Name>
+            <Value>18</Value>
+          </ListItem>
+        </LrodItemSource>
+        <SelectedHDName>S/HDU4 - 43</SelectedHDName>
+        <PhiTn>2670</PhiTn>
+        <DeflatPhiTn>0.106</DeflatPhiTn>
+        <Ta>1780</Ta>
+        <Height0>7.875</Height0>
+        <RodDiameter>0.625</RodDiameter>
+        <Dv>0.106</Dv>
+        <DvAsd>0.068</DvAsd>
+        <RodArea>0.30679615757712825</RodArea>
+        <SelectedLrodText>4 in</SelectedLrodText>
+        <SelectedLrod>4</SelectedLrod>
+        <Length>10</Length>
+        <Height>10</Height>
+      </XBraceViewModel>
+    </BaseWorkSpaceModel>
+  </XBraceViewModels>
+  <RoofRafterViewModels />
+  <ShearWallViewModels />
+  <WallViewModels />
+  <Wall2SpanViewModels />
+  <SpandrelViewModels />
+  <FloorViewModels />
+  <StackWallsViewModels />
+  <StackedXBracesViewModels />
+  <StackedShearwallsViewModels />
+  <KneewallViewModels />
+  <WindModuleViewModels />
+  <WallStudViewModels />
+  <CeilingViewModels />
+  <IsCustomWorkspaceReport>true</IsCustomWorkspaceReport>
+</WorkspaceViewModel>

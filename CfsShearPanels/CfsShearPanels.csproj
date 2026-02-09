@@ -16,10 +16,13 @@
     </PropertyGroup>
 
     <ItemGroup>
+      <PackageReference Include="DocumentFormat.OpenXml" Version="3.4.1" />
+      <PackageReference Include="DocumentFormat.OpenXml.Framework" Version="3.4.1" />
       <PackageReference Include="TeklaStructuralDesigner.RemotingAPI" Version="25.3.0" />
     </ItemGroup>
 
     <Target Name="SetChmod" AfterTargets="Build" Condition="'$(Configuration)'=='Debug'">
         <Exec Command="chmod +x '$(TargetPath)'" />
+        <Exec Command="cp ./.build/samplecfs.cfsd '$(OutputPath)'" />
     </Target>
 </Project>
